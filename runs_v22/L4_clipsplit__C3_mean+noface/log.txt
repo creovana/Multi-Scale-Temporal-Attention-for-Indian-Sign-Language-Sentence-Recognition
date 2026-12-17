@@ -1,0 +1,6 @@
+[L4_clipsplit__C3_mean+noface] fold 1: acc=94.41 (642/680) test samples whose source video is also in training: 100.0% [420s]
+[L4_clipsplit__C3_mean+noface] fold 2: acc=95.44 (649/680) test samples whose source video is also in training: 100.0% [831s]
+[L4_clipsplit__C3_mean+noface] fold 3: acc=95.88 (652/680) test samples whose source video is also in training: 100.0% [1234s]
+[L4_clipsplit__C3_mean+noface] fold 4: acc=94.12 (640/680) test samples whose source video is also in training: 100.0% [1663s]
+[L4_clipsplit__C3_mean+noface] fold 5: acc=94.26 (641/680) test samples whose source video is also in training: 100.0% [2081s]
+DONE L4_clipsplit__C3_mean+noface [2081s]

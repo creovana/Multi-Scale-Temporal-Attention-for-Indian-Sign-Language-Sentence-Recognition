@@ -1,0 +1,6 @@
+[L1_globalnorm__C3_mean+noface] r1 f1: acc=46.32 (63/136) F1=39.49 WER=53.32  [248s]
+[L1_globalnorm__C3_mean+noface] r1 f2: acc=55.88 (76/136) F1=49.93 WER=42.08  [501s]
+[L1_globalnorm__C3_mean+noface] r1 f3: acc=47.06 (64/136) F1=43.06 WER=51.88  [748s]
+[L1_globalnorm__C3_mean+noface] r1 f4: acc=51.47 (70/136) F1=45.22 WER=52.14  [991s]
+[L1_globalnorm__C3_mean+noface] r1 f5: acc=53.68 (73/136) F1=49.66 WER=42.28  [1236s]
+DONE L1_globalnorm__C3_mean+noface [1236s]

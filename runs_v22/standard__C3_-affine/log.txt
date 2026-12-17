@@ -1,0 +1,6 @@
+[standard__C3_-affine] r1 f1: acc=44.85 (61/136) F1=39.97 WER=53.66 {'tta_acc': 46.32352941176471, 'tta_precision': 42.21088435374149, 'tta_recall': 45.91836734693878, 'tta_f1': 41.054421768707485, 'tta_wer': 52.47018739352641, 'tta_n_correct': 63} [248s]
+[standard__C3_-affine] r1 f2: acc=55.15 (75/136) F1=50.41 WER=40.55 {'tta_acc': 55.14705882352941, 'tta_precision': 50.255102040816325, 'tta_recall': 54.59183673469388, 'tta_f1': 49.69387755102041, 'tta_wer': 42.58943781942078, 'tta_n_correct': 75} [495s]
+[standard__C3_-affine] r1 f3: acc=46.32 (63/136) F1=41.31 WER=53.92 {'tta_acc': 45.588235294117645, 'tta_precision': 42.3469387755102, 'tta_recall': 47.95918367346938, 'tta_f1': 42.3469387755102, 'tta_wer': 53.7542662116041, 'tta_n_correct': 62} [742s]
+[standard__C3_-affine] r1 f4: acc=52.94 (72/136) F1=45.78 WER=50.43 {'tta_acc': 53.67647058823529, 'tta_precision': 47.95918367346938, 'tta_recall': 53.06122448979592, 'tta_f1': 47.89115646258503, 'tta_wer': 50.76923076923077, 'tta_n_correct': 73} [998s]
+[standard__C3_-affine] r1 f5: acc=56.62 (77/136) F1=53.91 WER=42.62 {'tta_acc': 57.35294117647059, 'tta_precision': 54.166666666666664, 'tta_recall': 58.673469387755105, 'tta_f1': 53.40136054421768, 'tta_wer': 41.61073825503356, 'tta_n_correct': 78} [1250s]
+DONE standard__C3_-affine [1250s]

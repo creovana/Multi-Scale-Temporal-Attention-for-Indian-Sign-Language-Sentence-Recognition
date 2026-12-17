@@ -1,0 +1,6 @@
+[L3_augsplit__C3_mean+noface] fold 1: acc=99.51 (812/816) test samples whose source video is also in training: 100.0% [492s]
+[L3_augsplit__C3_mean+noface] fold 2: acc=99.75 (814/816) test samples whose source video is also in training: 100.0% [973s]
+[L3_augsplit__C3_mean+noface] fold 3: acc=100.00 (816/816) test samples whose source video is also in training: 100.0% [1483s]
+[L3_augsplit__C3_mean+noface] fold 4: acc=99.51 (812/816) test samples whose source video is also in training: 100.0% [1980s]
+[L3_augsplit__C3_mean+noface] fold 5: acc=100.00 (816/816) test samples whose source video is also in training: 100.0% [2478s]
+DONE L3_augsplit__C3_mean+noface [2478s]

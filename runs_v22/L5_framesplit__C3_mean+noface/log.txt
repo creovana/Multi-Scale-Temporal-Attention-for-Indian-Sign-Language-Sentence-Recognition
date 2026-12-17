@@ -1,0 +1,6 @@
+[L5_framesplit__C3_mean+noface] fold 1: frame acc=66.58 (5795/8704) test frames whose video is also in training: 100.0% [26s]
+[L5_framesplit__C3_mean+noface] fold 2: frame acc=67.10 (5840/8704) test frames whose video is also in training: 100.0% [51s]
+[L5_framesplit__C3_mean+noface] fold 3: frame acc=66.54 (5792/8704) test frames whose video is also in training: 100.0% [75s]
+[L5_framesplit__C3_mean+noface] fold 4: frame acc=66.60 (5797/8704) test frames whose video is also in training: 100.0% [100s]
+[L5_framesplit__C3_mean+noface] fold 5: frame acc=66.10 (5753/8704) test frames whose video is also in training: 100.0% [124s]
+DONE L5_framesplit__C3_mean+noface [124s]

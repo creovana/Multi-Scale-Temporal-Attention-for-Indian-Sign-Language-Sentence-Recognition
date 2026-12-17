@@ -1,0 +1,2 @@
+acc,precision,recall,f1,wer,n_test,n_correct,repeat,fold,protocol,config,leaky
+100.0,100.0,100.0,100.0,0.0,680,680,1,1,L6_resub,C3 mean+noface,1

@@ -1,0 +1,2 @@
+[L6_resub__C3_mean+noface] train = test: acc=100.00 (680/680) [310s]
+DONE L6_resub__C3_mean+noface [310s]

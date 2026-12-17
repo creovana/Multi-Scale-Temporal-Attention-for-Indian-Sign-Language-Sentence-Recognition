@@ -1,0 +1,6 @@
+[L2_oracle__C3_mean+noface] r1 f1: acc=44.85 (61/136) F1=38.56 WER=53.83 {'oracle_epoch': 25, 'oracle_acc': 46.32352941176471, 'final_acc': 44.85294117647059} [253s]
+[L2_oracle__C3_mean+noface] r1 f2: acc=58.09 (79/136) F1=51.16 WER=41.40 {'oracle_epoch': 60, 'oracle_acc': 58.08823529411765, 'final_acc': 58.08823529411765} [501s]
+[L2_oracle__C3_mean+noface] r1 f3: acc=46.32 (63/136) F1=41.97 WER=52.39 {'oracle_epoch': 60, 'oracle_acc': 46.32352941176471, 'final_acc': 46.32352941176471} [747s]
+[L2_oracle__C3_mean+noface] r1 f4: acc=52.94 (72/136) F1=45.63 WER=52.82 {'oracle_epoch': 40, 'oracle_acc': 54.41176470588235, 'final_acc': 52.94117647058824} [994s]
+[L2_oracle__C3_mean+noface] r1 f5: acc=50.74 (69/136) F1=47.64 WER=47.65 {'oracle_epoch': 45, 'oracle_acc': 51.470588235294116, 'final_acc': 50.73529411764706} [1242s]
+DONE L2_oracle__C3_mean+noface [1242s]

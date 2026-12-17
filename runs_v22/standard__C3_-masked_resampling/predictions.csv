@@ -1,0 +1,681 @@
+repeat,fold,file,true,pred,correct,selected,pred_tta
+1,1,He_is_going_into_the_room__MVI_6503.npy,He_is_going_into_the_room,He_is_going_into_the_room,1,,He_is_going_into_the_room
+1,1,He_is_going_into_the_room__he is going into the room (2).npy,He_is_going_into_the_room,are_you_hiding_something,0,,are_you_hiding_something
+1,1,This_place_is_beautiful__beautiful (2).npy,This_place_is_beautiful,This_place_is_beautiful,1,,This_place_is_beautiful
+1,1,are_you_free_today__are you free today (2).npy,are_you_free_today,had_your_food,0,,had_your_food
+1,1,are_you_free_today__are you free today.npy,are_you_free_today,i_do_not_agree,0,,i_do_not_agree
+1,1,are_you_hiding_something__MVI_6209.npy,are_you_hiding_something,he_would_be_coming_today,0,,he_would_be_coming_today
+1,1,bring_water_for_me__bring water for me (6).npy,bring_water_for_me,you_are_bad,0,,you_are_bad
+1,1,can_i_help_you__can i help you (2).npy,can_i_help_you,how_can_i_help_you,0,,had_your_food
+1,1,can_i_help_you__help (4).npy,can_i_help_you,how_can_i_help_you,0,,how_can_i_help_you
+1,1,can_you_repeat_that_please__can you repeat that please (1).npy,can_you_repeat_that_please,nice_to_meet_you,0,,nice_to_meet_you
+1,1,comb_your_hair__comb (2).npy,comb_your_hair,comb_your_hair,1,,comb_your_hair
+1,1,comb_your_hair__comb (3).npy,comb_your_hair,comb_your_hair,1,,comb_your_hair
+1,1,congratulations__congratulations.npy,congratulations,i_got_hurt,0,,had_your_food
+1,1,could_you_please_talk_slower__could you please talk slower (6).npy,could_you_please_talk_slower,could_you_please_talk_slower,1,,could_you_please_talk_slower
+1,1,could_you_please_talk_slower__could you please talk slower (7).npy,could_you_please_talk_slower,could_you_please_talk_slower,1,,could_you_please_talk_slower
+1,1,do_me_a_favour__favour (5).npy,do_me_a_favour,can_i_help_you,0,,can_i_help_you
+1,1,do_not_abuse_him__abuse (4).npy,do_not_abuse_him,do_not_abuse_him,1,,do_not_abuse_him
+1,1,do_not_be_stubborn__stubborn (4).npy,do_not_be_stubborn,do_not_be_stubborn,1,,do_not_be_stubborn
+1,1,do_not_hurt_me__do not hurt me.npy,do_not_hurt_me,do_not_hurt_me,1,,do_not_hurt_me
+1,1,do_not_hurt_me__hurt me.npy,do_not_hurt_me,do_not_hurt_me,1,,do_not_hurt_me
+1,1,do_not_make_me_angry__do not make me angry (2).npy,do_not_make_me_angry,how_dare_you,0,,how_dare_you
+1,1,do_not_take_it_to_the_heart__heart (2).npy,do_not_take_it_to_the_heart,do_not_take_it_to_the_heart,1,,do_not_be_stubborn
+1,1,do_not_take_it_to_the_heart__heart (3).npy,do_not_take_it_to_the_heart,do_not_take_it_to_the_heart,1,,do_not_take_it_to_the_heart
+1,1,do_not_worry__do not worry.npy,do_not_worry,i_really_appreciate_it,0,,i_really_appreciate_it
+1,1,do_you_need_something__something (3).npy,do_you_need_something,which_collegeschool_are_you_from,0,,do_you_need_something
+1,1,go_and_sleep__go and sleep (2).npy,go_and_sleep,could_you_please_talk_slower,0,,could_you_please_talk_slower
+1,1,go_and_sleep__sleep (4).npy,go_and_sleep,go_and_sleep,1,,go_and_sleep
+1,1,had_your_food__had your food.npy,had_your_food,had_your_food,1,,had_your_food
+1,1,he_came_by_train__he came by train.npy,he_came_by_train,you_are_welcome,0,,you_are_welcome
+1,1,he_came_by_train__train (4).npy,he_came_by_train,he_came_by_train,1,,he_came_by_train
+1,1,he_is_on_the_way__way (4).npy,he_is_on_the_way,why_are_you_angry,0,,why_are_you_angry
+1,1,he_she_is_my_friend__friend.npy,he_she_is_my_friend,he_she_is_my_friend,1,,he_she_is_my_friend
+1,1,he_would_be_coming_today__he would be coming today.npy,he_would_be_coming_today,i_enjoyed_a_lot,0,,shall_we_go_outside
+1,1,he_would_be_coming_today__today (2).npy,he_would_be_coming_today,he_would_be_coming_today,1,,he_would_be_coming_today
+1,1,help_me__help me (7).npy,help_me,he_she_is_my_friend,0,,he_she_is_my_friend
+1,1,hi_how_are_you__hi how are you (4).npy,hi_how_are_you,hi_how_are_you,1,,hi_how_are_you
+1,1,hi_how_are_you__hi how are you (6).npy,hi_how_are_you,hi_how_are_you,1,,hi_how_are_you
+1,1,how_are_things__things (3).npy,how_are_things,do_not_worry,0,,how_are_things
+1,1,how_can_i_help_you__how can i help you (4).npy,how_can_i_help_you,how_can_i_help_you,1,,how_can_i_help_you
+1,1,how_can_i_trust_you__trust (2).npy,how_can_i_trust_you,do_not_worry,0,,do_not_worry
+1,1,how_can_i_trust_you__trust (5).npy,how_can_i_trust_you,what_are_you_doing,0,,what_are_you_doing
+1,1,how_dare_you__dare (5).npy,how_dare_you,This_place_is_beautiful,0,,how_dare_you
+1,1,how_old_are_you__how old are you (1).npy,how_old_are_you,could_you_please_talk_slower,0,,could_you_please_talk_slower
+1,1,i_am_(age)__i am (age) (3).npy,i_am_(age),how_old_are_you,0,,how_old_are_you
+1,1,i_am_(age)__i am (age) (5).npy,i_am_(age),i_got_hurt,0,,i_am_(age)
+1,1,i_am_afraid_of_that__afraid (2).npy,i_am_afraid_of_that,i_am_afraid_of_that,1,,i_am_afraid_of_that
+1,1,i_am_crying__i am crying (5).npy,i_am_crying,you_can_do_it,0,,you_can_do_it
+1,1,i_am_feeling_bored__bored (4).npy,i_am_feeling_bored,i_am_tired,0,,i_am_tired
+1,1,i_am_feeling_bored__i am feeling bored.npy,i_am_feeling_bored,i_enjoyed_a_lot,0,,i_enjoyed_a_lot
+1,1,i_am_feeling_cold__cold.npy,i_am_feeling_cold,i_am_feeling_cold,1,,i_am_feeling_cold
+1,1,i_am_fine._thank_you_sir__fine thank (3).npy,i_am_fine._thank_you_sir,i_am_fine._thank_you_sir,1,,i_am_fine._thank_you_sir
+1,1,i_am_fine._thank_you_sir__i am fine. thank you sir (2).npy,i_am_fine._thank_you_sir,i_am_very_happy,0,,i_am_very_happy
+1,1,i_am_hungry__i am hungry   (5).npy,i_am_hungry,i_am_hungry,1,,i_am_hungry
+1,1,i_am_in_dilemma_what_to_do__i am in dilemma what to do.npy,i_am_in_dilemma_what_to_do,hi_how_are_you,0,,hi_how_are_you
+1,1,i_am_not_really_sure__really sure (3).npy,i_am_not_really_sure,i_am_not_really_sure,1,,i_am_not_really_sure
+1,1,i_am_not_really_sure__really sure.npy,i_am_not_really_sure,it_does_not_make_any_difference_to_me,0,,it_does_not_make_any_difference_to_me
+1,1,i_am_really_grateful__i am really grateful.npy,i_am_really_grateful,i_am_very_happy,0,,i_am_very_happy
+1,1,i_am_sitting_in_the_class__sitting (4).npy,i_am_sitting_in_the_class,it_does_not_make_any_difference_to_me,0,,it_does_not_make_any_difference_to_me
+1,1,i_am_so_sorry_to_hear_that__sorry hear (3).npy,i_am_so_sorry_to_hear_that,i_am_so_sorry_to_hear_that,1,,i_am_so_sorry_to_hear_that
+1,1,i_am_so_sorry_to_hear_that__sorry hear (4).npy,i_am_so_sorry_to_hear_that,i_am_so_sorry_to_hear_that,1,,i_am_so_sorry_to_hear_that
+1,1,i_am_suffering_from_fever__fever (3).npy,i_am_suffering_from_fever,i_am_suffering_from_fever,1,,i_am_suffering_from_fever
+1,1,i_am_tired__i am tired (2).npy,i_am_tired,it_was_nice_chatting_with_you,0,,it_was_nice_chatting_with_you
+1,1,i_am_very_happy__i am very happy (2).npy,i_am_very_happy,i_am_fine._thank_you_sir,0,,i_am_fine._thank_you_sir
+1,1,i_am_very_happy__very happy (2).npy,i_am_very_happy,i_am_very_happy,1,,i_am_very_happy
+1,1,i_can_not_help_you_there__MVI_6109.npy,i_can_not_help_you_there,how_can_i_help_you,0,,how_can_i_help_you
+1,1,i_do_not_agree__agree (2).npy,i_do_not_agree,i_do_not_agree,1,,i_do_not_agree
+1,1,i_do_not_like_it__hate (3).npy,i_do_not_like_it,i_do_not_like_it,1,,i_do_not_like_it
+1,1,i_do_not_like_it__hate.npy,i_do_not_like_it,i_do_not_like_it,1,,"you_need_a_medicine,_take_this_one"
+1,1,i_do_not_mean_it__mean.npy,i_do_not_mean_it,This_place_is_beautiful,0,,This_place_is_beautiful
+1,1,i_enjoyed_a_lot__enjoy (2).npy,i_enjoyed_a_lot,This_place_is_beautiful,0,,This_place_is_beautiful
+1,1,i_enjoyed_a_lot__enjoyed (4).npy,i_enjoyed_a_lot,thank_you_so_much,0,,i_enjoyed_a_lot
+1,1,i_got_hurt__i got hurt (2).npy,i_got_hurt,do_not_hurt_me,0,,do_not_hurt_me
+1,1,i_like_you_i_love_you__MVI_6207.npy,i_like_you_i_love_you,i_like_you_i_love_you,1,,i_like_you_i_love_you
+1,1,i_like_you_i_love_you__love.npy,i_like_you_i_love_you,i_like_you_i_love_you,1,,i_like_you_i_love_you
+1,1,i_need_water__i need water 7.npy,i_need_water,i_am_crying,0,,i_am_crying
+1,1,i_promise__i promise.npy,i_promise,i_promise,1,,i_promise
+1,1,i_promise__promise (5).npy,i_promise,i_am_really_grateful,0,,i_am_really_grateful
+1,1,i_really_appreciate_it__i really appreciate it (1).npy,i_really_appreciate_it,i_am_fine._thank_you_sir,0,,i_am_fine._thank_you_sir
+1,1,i_somehow_got_to_know_about_it__somehow (5).npy,i_somehow_got_to_know_about_it,take_care_of_yourself,0,,take_care_of_yourself
+1,1,i_was_stopped_by_some_one__MVI_6504.npy,i_was_stopped_by_some_one,i_was_stopped_by_some_one,1,,i_was_stopped_by_some_one
+1,1,i_was_stopped_by_some_one__stopped (3).npy,i_was_stopped_by_some_one,i_do_not_mean_it,0,,i_do_not_mean_it
+1,1,it_does_not_make_any_difference_to_me__it does not make any difference to me (2).npy,it_does_not_make_any_difference_to_me,it_does_not_make_any_difference_to_me,1,,it_does_not_make_any_difference_to_me
+1,1,it_was_nice_chatting_with_you__MVI_6398.npy,it_was_nice_chatting_with_you,it_was_nice_chatting_with_you,1,,it_was_nice_chatting_with_you
+1,1,it_was_nice_chatting_with_you__MVI_6724.npy,it_was_nice_chatting_with_you,it_was_nice_chatting_with_you,1,,it_was_nice_chatting_with_you
+1,1,let_him_take_time__let him take time (2).npy,let_him_take_time,you_are_bad,0,,when_will_the_train_leave
+1,1,my_name_is_xxxxxxxx__my name is xxxxxxxx (1).npy,my_name_is_xxxxxxxx,my_name_is_xxxxxxxx,1,,my_name_is_xxxxxxxx
+1,1,nice_to_meet_you__nice to meet you (5).npy,nice_to_meet_you,i_am_really_grateful,0,,i_am_really_grateful
+1,1,nice_to_meet_you__nice to meet you (6).npy,nice_to_meet_you,i_am_really_grateful,0,,i_am_really_grateful
+1,1,now_onwards_he_will_never_hurt_you__never hurt.npy,now_onwards_he_will_never_hurt_you,now_onwards_he_will_never_hurt_you,1,,now_onwards_he_will_never_hurt_you
+1,1,pour_some_more_water_into_the_glass__pour (4).npy,pour_some_more_water_into_the_glass,could_you_please_talk_slower,0,,could_you_please_talk_slower
+1,1,prepare_the_bed__bed (5).npy,prepare_the_bed,you_are_welcome,0,,you_are_welcome
+1,1,prepare_the_bed__prepare the bed.npy,prepare_the_bed,prepare_the_bed,1,,prepare_the_bed
+1,1,serve_the_food__serve (2).npy,serve_the_food,do_you_need_something,0,,do_you_need_something
+1,1,serve_the_food__serve 1.npy,serve_the_food,do_not_abuse_him,0,,do_not_abuse_him
+1,1,shall_we_go_outside__outside (3).npy,shall_we_go_outside,He_is_going_into_the_room,0,,He_is_going_into_the_room
+1,1,speak_softly__softly (3).npy,speak_softly,speak_softly,1,,speak_softly
+1,1,speak_softly__softly 1.npy,speak_softly,what_happened,0,,what_happened
+1,1,take_care_of_yourself__take care of yourself.npy,take_care_of_yourself,take_care_of_yourself,1,,take_care_of_yourself
+1,1,tell_me_truth__tell me truth (2).npy,tell_me_truth,how_dare_you,0,,i_do_not_agree
+1,1,thank_you_so_much__thank you so much (1).npy,thank_you_so_much,thank_you_so_much,1,,thank_you_so_much
+1,1,thank_you_so_much__thank you so much (7).npy,thank_you_so_much,i_am_afraid_of_that,0,,i_am_afraid_of_that
+1,1,that_is_so_kind_of_you__that is so kind of you.npy,that_is_so_kind_of_you,that_is_so_kind_of_you,1,,that_is_so_kind_of_you
+1,1,try_to_understand__try to understand.npy,try_to_understand,i_do_not_mean_it,0,,try_to_understand
+1,1,turn_on_light_turn_off_light__turn on lightturn off light.npy,turn_on_light_turn_off_light,what_do_you_want_to_become,0,,what_do_you_want_to_become
+1,1,turn_on_light_turn_off_light__turn on.npy,turn_on_light_turn_off_light,turn_on_light_turn_off_light,1,,turn_on_light_turn_off_light
+1,1,we_are_all_with_you__we are all with you.npy,we_are_all_with_you,prepare_the_bed,0,,prepare_the_bed
+1,1,wear_the_shirt__shirt (2).npy,wear_the_shirt,wear_the_shirt,1,,wear_the_shirt
+1,1,wear_the_shirt__shirt (3).npy,wear_the_shirt,wear_the_shirt,1,,wear_the_shirt
+1,1,what_are_you_doing__what are you doing (3).npy,what_are_you_doing,what_do_you_think,0,,what_do_you_think
+1,1,what_did_you_tell_him__tell him.npy,what_did_you_tell_him,what_did_you_tell_him,1,,what_did_you_tell_him
+1,1,what_do_you_do__what do you do (3).npy,what_do_you_do,what_are_you_doing,0,,what_are_you_doing
+1,1,what_do_you_do__what do you do (6).npy,what_do_you_do,speak_softly,0,,you_are_bad
+1,1,what_do_you_think__what do you think (4).npy,what_do_you_think,what_you_want,0,,why_are_you_angry
+1,1,what_do_you_want_to_become__become (4).npy,what_do_you_want_to_become,i_really_appreciate_it,0,,what_do_you_want_to_become
+1,1,what_happened__happen.npy,what_happened,who_are_you,0,,who_are_you
+1,1,what_happened__happened (2).npy,what_happened,who_are_you,0,,who_are_you
+1,1,what_is_your_phone_number__what is your phone number (1).npy,what_is_your_phone_number,what_is_your_phone_number,1,,what_is_your_phone_number
+1,1,what_you_want__what you want (7).npy,what_you_want,what_do_you_do,0,,what_do_you_do
+1,1,when_will_the_train_leave__leave (5).npy,when_will_the_train_leave,when_will_the_train_leave,1,,when_will_the_train_leave
+1,1,when_will_the_train_leave__when will the train leave.npy,when_will_the_train_leave,pour_some_more_water_into_the_glass,0,,pour_some_more_water_into_the_glass
+1,1,where_are_you_from__where are you from (7).npy,where_are_you_from,which_collegeschool_are_you_from,0,,which_collegeschool_are_you_from
+1,1,which_collegeschool_are_you_from__which collegeschool are you from (2).npy,which_collegeschool_are_you_from,how_can_i_trust_you,0,,what_happened
+1,1,who_are_you__who are you (1).npy,who_are_you,what_you_want,0,,what_you_want
+1,1,who_are_you__who are you (8).npy,who_are_you,what_is_your_phone_number,0,,who_are_you
+1,1,why_are_you_angry__angry (2).npy,why_are_you_angry,what_do_you_want_to_become,0,,what_do_you_want_to_become
+1,1,why_are_you_crying__crying (4).npy,why_are_you_crying,why_are_you_crying,1,,why_are_you_crying
+1,1,why_are_you_crying__why are you crying.npy,why_are_you_crying,why_are_you_disappointed,0,,why_are_you_disappointed
+1,1,why_are_you_disappointed__disappointed (4).npy,why_are_you_disappointed,who_are_you,0,,why_are_you_disappointed
+1,1,you_are_bad__bad (2).npy,you_are_bad,why_are_you_disappointed,0,,why_are_you_disappointed
+1,1,you_are_bad__bad (4).npy,you_are_bad,he_is_on_the_way,0,,he_is_on_the_way
+1,1,you_are_good__good.npy,you_are_good,you_are_good,1,,you_are_good
+1,1,you_are_welcome__welcome (4).npy,you_are_welcome,you_are_welcome,1,,you_are_welcome
+1,1,you_can_do_it__can do (2).npy,you_can_do_it,you_are_good,0,,you_are_good
+1,1,you_can_do_it__you can do it.npy,you_can_do_it,i_somehow_got_to_know_about_it,0,,i_somehow_got_to_know_about_it
+1,1,"you_do_anything,_i_do_not_care__you do anything, i do not care.npy","you_do_anything,_i_do_not_care",i_am_in_dilemma_what_to_do,0,,i_am_in_dilemma_what_to_do
+1,1,"you_need_a_medicine,_take_this_one__you need a medicine, take this one.npy","you_need_a_medicine,_take_this_one","you_need_a_medicine,_take_this_one",1,,"you_need_a_medicine,_take_this_one"
+1,2,He_is_going_into_the_room__room (2).npy,He_is_going_into_the_room,He_is_going_into_the_room,1,,He_is_going_into_the_room
+1,2,He_is_going_into_the_room__room (4).npy,He_is_going_into_the_room,He_is_going_into_the_room,1,,He_is_going_into_the_room
+1,2,This_place_is_beautiful__beautiful.npy,This_place_is_beautiful,This_place_is_beautiful,1,,This_place_is_beautiful
+1,2,are_you_free_today__free.npy,are_you_free_today,are_you_free_today,1,,are_you_free_today
+1,2,are_you_hiding_something__MVI_6507.npy,are_you_hiding_something,are_you_hiding_something,1,,are_you_hiding_something
+1,2,are_you_hiding_something__are you hiding something (2).npy,are_you_hiding_something,could_you_please_talk_slower,0,,could_you_please_talk_slower
+1,2,bring_water_for_me__bring water for me (4).npy,bring_water_for_me,bring_water_for_me,1,,bring_water_for_me
+1,2,can_i_help_you__help (2).npy,can_i_help_you,how_can_i_help_you,0,,how_can_i_help_you
+1,2,can_i_help_you__help (5).npy,can_i_help_you,how_can_i_help_you,0,,help_me
+1,2,can_you_repeat_that_please__can you repeat that please (8).npy,can_you_repeat_that_please,i_promise,0,,i_promise
+1,2,comb_your_hair__comb (5).npy,comb_your_hair,i_do_not_mean_it,0,,i_do_not_mean_it
+1,2,comb_your_hair__comb your hair (2).npy,comb_your_hair,comb_your_hair,1,,comb_your_hair
+1,2,congratulations__congratulations (2).npy,congratulations,i_really_appreciate_it,0,,congratulations
+1,2,could_you_please_talk_slower__could you please talk slower (2).npy,could_you_please_talk_slower,pour_some_more_water_into_the_glass,0,,pour_some_more_water_into_the_glass
+1,2,do_me_a_favour__do me a favour.npy,do_me_a_favour,he_she_is_my_friend,0,,he_she_is_my_friend
+1,2,do_me_a_favour__favour.npy,do_me_a_favour,do_me_a_favour,1,,do_me_a_favour
+1,2,do_not_abuse_him__abuse (3).npy,do_not_abuse_him,do_not_abuse_him,1,,do_not_abuse_him
+1,2,do_not_be_stubborn__stubborn (2).npy,do_not_be_stubborn,do_not_be_stubborn,1,,do_not_be_stubborn
+1,2,do_not_hurt_me__do not hurt me (2).npy,do_not_hurt_me,do_not_worry,0,,do_not_worry
+1,2,do_not_hurt_me__hurt.npy,do_not_hurt_me,how_can_i_trust_you,0,,how_can_i_trust_you
+1,2,do_not_make_me_angry__me angry (5).npy,do_not_make_me_angry,do_not_make_me_angry,1,,do_not_make_me_angry
+1,2,do_not_take_it_to_the_heart__do not take it to the heart.npy,do_not_take_it_to_the_heart,are_you_free_today,0,,are_you_free_today
+1,2,do_not_worry__worry (2).npy,do_not_worry,how_can_i_trust_you,0,,how_can_i_trust_you
+1,2,do_not_worry__worry (3).npy,do_not_worry,do_not_hurt_me,0,,do_not_hurt_me
+1,2,do_you_need_something__something.npy,do_you_need_something,do_you_need_something,1,,do_you_need_something
+1,2,go_and_sleep__go and sleep.npy,go_and_sleep,i_promise,0,,i_promise
+1,2,go_and_sleep__sleep (2).npy,go_and_sleep,"you_do_anything,_i_do_not_care",0,,"you_do_anything,_i_do_not_care"
+1,2,had_your_food__food (3).npy,had_your_food,had_your_food,1,,had_your_food
+1,2,he_came_by_train__he came by train (2).npy,he_came_by_train,go_and_sleep,0,,go_and_sleep
+1,2,he_came_by_train__train.npy,he_came_by_train,he_came_by_train,1,,he_came_by_train
+1,2,he_is_on_the_way__way.npy,he_is_on_the_way,he_is_on_the_way,1,,he_is_on_the_way
+1,2,he_she_is_my_friend__heshe is my friend.npy,he_she_is_my_friend,he_she_is_my_friend,1,,he_she_is_my_friend
+1,2,he_would_be_coming_today__today (3).npy,he_would_be_coming_today,he_would_be_coming_today,1,,he_would_be_coming_today
+1,2,he_would_be_coming_today__today (4).npy,he_would_be_coming_today,when_will_the_train_leave,0,,when_will_the_train_leave
+1,2,help_me__help me (3).npy,help_me,help_me,1,,help_me
+1,2,hi_how_are_you__hi how are you (7).npy,hi_how_are_you,hi_how_are_you,1,,hi_how_are_you
+1,2,how_are_things__how are things (2).npy,how_are_things,you_are_welcome,0,,you_are_welcome
+1,2,how_are_things__things (4).npy,how_are_things,how_are_things,1,,how_are_things
+1,2,how_can_i_help_you__how can i help you (7).npy,how_can_i_help_you,how_can_i_help_you,1,,how_can_i_help_you
+1,2,how_can_i_trust_you__how can i trust you (2).npy,how_can_i_trust_you,which_collegeschool_are_you_from,0,,which_collegeschool_are_you_from
+1,2,how_dare_you__dare (3).npy,how_dare_you,how_dare_you,1,,how_dare_you
+1,2,how_dare_you__dare.npy,how_dare_you,how_dare_you,1,,how_dare_you
+1,2,how_old_are_you__how old are you (4).npy,how_old_are_you,how_old_are_you,1,,how_old_are_you
+1,2,i_am_(age)__i am (age) (2).npy,i_am_(age),i_am_(age),1,,i_am_(age)
+1,2,i_am_afraid_of_that__afraid (3).npy,i_am_afraid_of_that,i_am_afraid_of_that,1,,i_am_afraid_of_that
+1,2,i_am_afraid_of_that__afraid (4).npy,i_am_afraid_of_that,i_am_afraid_of_that,1,,i_am_afraid_of_that
+1,2,i_am_crying__i am crying (7).npy,i_am_crying,i_am_feeling_cold,0,,i_am_feeling_cold
+1,2,i_am_feeling_bored__bored (2).npy,i_am_feeling_bored,i_am_feeling_bored,1,,i_am_feeling_bored
+1,2,i_am_feeling_bored__bored (5).npy,i_am_feeling_bored,i_am_tired,0,,i_am_feeling_bored
+1,2,i_am_feeling_cold__cold (3).npy,i_am_feeling_cold,i_am_feeling_cold,1,,i_am_feeling_cold
+1,2,i_am_fine._thank_you_sir__i am fine. thank you sir.npy,i_am_fine._thank_you_sir,i_am_crying,0,,i_am_crying
+1,2,i_am_hungry__i am hungry   (2).npy,i_am_hungry,nice_to_meet_you,0,,nice_to_meet_you
+1,2,i_am_hungry__i am hungry   (6).npy,i_am_hungry,i_am_hungry,1,,i_am_hungry
+1,2,i_am_in_dilemma_what_to_do__i am in dilemma what to do (2).npy,i_am_in_dilemma_what_to_do,i_am_feeling_bored,0,,i_am_feeling_bored
+1,2,i_am_not_really_sure__i am not really sure.npy,i_am_not_really_sure,i_am_not_really_sure,1,,i_am_not_really_sure
+1,2,i_am_not_really_sure__really sure (4).npy,i_am_not_really_sure,i_am_(age),0,,i_am_(age)
+1,2,i_am_really_grateful__MVI_6721.npy,i_am_really_grateful,i_am_really_grateful,1,,i_am_really_grateful
+1,2,i_am_sitting_in_the_class__sitting (2).npy,i_am_sitting_in_the_class,i_am_sitting_in_the_class,1,,i_am_sitting_in_the_class
+1,2,i_am_so_sorry_to_hear_that__sorry hear.npy,i_am_so_sorry_to_hear_that,i_am_so_sorry_to_hear_that,1,,i_am_so_sorry_to_hear_that
+1,2,i_am_suffering_from_fever__fever (2).npy,i_am_suffering_from_fever,i_am_suffering_from_fever,1,,i_am_suffering_from_fever
+1,2,i_am_suffering_from_fever__fever.npy,i_am_suffering_from_fever,i_am_suffering_from_fever,1,,i_am_suffering_from_fever
+1,2,i_am_tired__tired (2).npy,i_am_tired,i_am_feeling_bored,0,,i_am_feeling_bored
+1,2,i_am_very_happy__very happy (4).npy,i_am_very_happy,i_am_very_happy,1,,i_am_very_happy
+1,2,i_can_not_help_you_there__MVI_6399.npy,i_can_not_help_you_there,i_can_not_help_you_there,1,,i_can_not_help_you_there
+1,2,i_can_not_help_you_there__i can not help you there (2).npy,i_can_not_help_you_there,how_can_i_help_you,0,,how_can_i_help_you
+1,2,i_do_not_agree__i do not agree (2).npy,i_do_not_agree,why_are_you_angry,0,,why_are_you_angry
+1,2,i_do_not_like_it__hate (4).npy,i_do_not_like_it,i_do_not_like_it,1,,i_do_not_like_it
+1,2,i_do_not_like_it__i do not like it (2).npy,i_do_not_like_it,i_do_not_mean_it,0,,he_came_by_train
+1,2,i_do_not_mean_it__i do not mean it.npy,i_do_not_mean_it,i_do_not_like_it,0,,i_do_not_like_it
+1,2,i_enjoyed_a_lot__enjoyed (2).npy,i_enjoyed_a_lot,i_enjoyed_a_lot,1,,i_enjoyed_a_lot
+1,2,i_enjoyed_a_lot__enjoyed (3).npy,i_enjoyed_a_lot,he_she_is_my_friend,0,,he_she_is_my_friend
+1,2,i_got_hurt__i got hurt.npy,i_got_hurt,i_am_really_grateful,0,,i_am_really_grateful
+1,2,i_like_you_i_love_you__MVI_6682.npy,i_like_you_i_love_you,i_like_you_i_love_you,1,,i_like_you_i_love_you
+1,2,i_like_you_i_love_you__i love you (2).npy,i_like_you_i_love_you,i_like_you_i_love_you,1,,i_like_you_i_love_you
+1,2,i_need_water__i need water 2.npy,i_need_water,i_need_water,1,,i_need_water
+1,2,i_promise__promise (3).npy,i_promise,i_promise,1,,i_promise
+1,2,i_really_appreciate_it__i really appreciate it (3).npy,i_really_appreciate_it,i_really_appreciate_it,1,,i_really_appreciate_it
+1,2,i_really_appreciate_it__i really appreciate it (4).npy,i_really_appreciate_it,i_really_appreciate_it,1,,i_really_appreciate_it
+1,2,i_somehow_got_to_know_about_it__i somehow got to know about it.npy,i_somehow_got_to_know_about_it,what_did_you_tell_him,0,,you_can_do_it
+1,2,i_was_stopped_by_some_one__MVI_6955.npy,i_was_stopped_by_some_one,i_was_stopped_by_some_one,1,,i_was_stopped_by_some_one
+1,2,i_was_stopped_by_some_one__i was stopped by someone (2).npy,i_was_stopped_by_some_one,what_do_you_want_to_become,0,,do_not_worry
+1,2,it_does_not_make_any_difference_to_me__difference (3).npy,it_does_not_make_any_difference_to_me,it_does_not_make_any_difference_to_me,1,,it_does_not_make_any_difference_to_me
+1,2,it_was_nice_chatting_with_you__MVI_6853.npy,it_was_nice_chatting_with_you,it_was_nice_chatting_with_you,1,,it_was_nice_chatting_with_you
+1,2,let_him_take_time__time (3).npy,let_him_take_time,let_him_take_time,1,,let_him_take_time
+1,2,let_him_take_time__time (5).npy,let_him_take_time,let_him_take_time,1,,let_him_take_time
+1,2,my_name_is_xxxxxxxx__my name is xxxxxxxx (3).npy,my_name_is_xxxxxxxx,my_name_is_xxxxxxxx,1,,my_name_is_xxxxxxxx
+1,2,nice_to_meet_you__nice to meet you (3).npy,nice_to_meet_you,i_am_really_grateful,0,,i_am_really_grateful
+1,2,nice_to_meet_you__nice to meet you (8).npy,nice_to_meet_you,how_dare_you,0,,he_came_by_train
+1,2,now_onwards_he_will_never_hurt_you__never hurt (3).npy,now_onwards_he_will_never_hurt_you,now_onwards_he_will_never_hurt_you,1,,now_onwards_he_will_never_hurt_you
+1,2,pour_some_more_water_into_the_glass__pour (3).npy,pour_some_more_water_into_the_glass,pour_some_more_water_into_the_glass,1,,pour_some_more_water_into_the_glass
+1,2,prepare_the_bed__bed (2).npy,prepare_the_bed,prepare_the_bed,1,,prepare_the_bed
+1,2,prepare_the_bed__prepare the bed (2).npy,prepare_the_bed,prepare_the_bed,1,,prepare_the_bed
+1,2,serve_the_food__serve the food (2).npy,serve_the_food,serve_the_food,1,,serve_the_food
+1,2,shall_we_go_outside__outside (2).npy,shall_we_go_outside,shall_we_go_outside,1,,shall_we_go_outside
+1,2,shall_we_go_outside__outside.npy,shall_we_go_outside,shall_we_go_outside,1,,shall_we_go_outside
+1,2,speak_softly__softly (4).npy,speak_softly,you_are_bad,0,,you_are_bad
+1,2,take_care_of_yourself__take care (5).npy,take_care_of_yourself,take_care_of_yourself,1,,that_is_so_kind_of_you
+1,2,take_care_of_yourself__take care.npy,take_care_of_yourself,take_care_of_yourself,1,,take_care_of_yourself
+1,2,tell_me_truth__truth (4).npy,tell_me_truth,do_not_make_me_angry,0,,do_not_make_me_angry
+1,2,thank_you_so_much__thank you so much (6).npy,thank_you_so_much,thank_you_so_much,1,,thank_you_so_much
+1,2,that_is_so_kind_of_you__MVI_6540.npy,that_is_so_kind_of_you,that_is_so_kind_of_you,1,,that_is_so_kind_of_you
+1,2,that_is_so_kind_of_you__MVI_6722.npy,that_is_so_kind_of_you,that_is_so_kind_of_you,1,,that_is_so_kind_of_you
+1,2,try_to_understand__understand (4).npy,try_to_understand,try_to_understand,1,,try_to_understand
+1,2,turn_on_light_turn_off_light__turn on (2).npy,turn_on_light_turn_off_light,turn_on_light_turn_off_light,1,,turn_on_light_turn_off_light
+1,2,turn_on_light_turn_off_light__turn on (5).npy,turn_on_light_turn_off_light,turn_on_light_turn_off_light,1,,turn_on_light_turn_off_light
+1,2,we_are_all_with_you__MVI_6506.npy,we_are_all_with_you,he_she_is_my_friend,0,,we_are_all_with_you
+1,2,wear_the_shirt__shirt (5).npy,wear_the_shirt,wear_the_shirt,1,,wear_the_shirt
+1,2,what_are_you_doing__what are you doing (4).npy,what_are_you_doing,what_is_your_phone_number,0,,what_is_your_phone_number
+1,2,what_are_you_doing__what are you doing (7).npy,what_are_you_doing,you_are_welcome,0,,you_are_welcome
+1,2,what_did_you_tell_him__tell him (4).npy,what_did_you_tell_him,you_can_do_it,0,,you_can_do_it
+1,2,what_do_you_do__what do you do (1).npy,what_do_you_do,what_are_you_doing,0,,what_are_you_doing
+1,2,what_do_you_think__what do you think (6).npy,what_do_you_think,what_do_you_think,1,,what_do_you_think
+1,2,what_do_you_think__what do you think (7).npy,what_do_you_think,i_am_so_sorry_to_hear_that,0,,i_am_so_sorry_to_hear_that
+1,2,what_do_you_want_to_become__become (2).npy,what_do_you_want_to_become,why_are_you_angry,0,,why_are_you_angry
+1,2,what_happened__MVI_6495.npy,what_happened,why_are_you_crying,0,,why_are_you_crying
+1,2,what_is_your_phone_number__what is your phone number (5).npy,what_is_your_phone_number,what_is_your_phone_number,1,,what_do_you_do
+1,2,what_is_your_phone_number__what is your phone number (8).npy,what_is_your_phone_number,what_is_your_phone_number,1,,what_is_your_phone_number
+1,2,what_you_want__what you want (4).npy,what_you_want,we_are_all_with_you,0,,we_are_all_with_you
+1,2,when_will_the_train_leave__leave (2).npy,when_will_the_train_leave,when_will_the_train_leave,1,,when_will_the_train_leave
+1,2,when_will_the_train_leave__leave (3).npy,when_will_the_train_leave,when_will_the_train_leave,1,,when_will_the_train_leave
+1,2,where_are_you_from__where are you from (3).npy,where_are_you_from,"you_need_a_medicine,_take_this_one",0,,"you_need_a_medicine,_take_this_one"
+1,2,which_collegeschool_are_you_from__which collegeschool are you from.npy,which_collegeschool_are_you_from,"you_do_anything,_i_do_not_care",0,,which_collegeschool_are_you_from
+1,2,who_are_you__who are you (3).npy,who_are_you,who_are_you,1,,how_old_are_you
+1,2,who_are_you__who are you (4).npy,who_are_you,what_happened,0,,what_happened
+1,2,why_are_you_angry__angry (3).npy,why_are_you_angry,why_are_you_angry,1,,why_are_you_angry
+1,2,why_are_you_crying__why are you crying (2).npy,why_are_you_crying,what_happened,0,,what_happened
+1,2,why_are_you_disappointed__disappointed (3).npy,why_are_you_disappointed,you_are_bad,0,,how_old_are_you
+1,2,why_are_you_disappointed__disappointed (5).npy,why_are_you_disappointed,had_your_food,0,,had_your_food
+1,2,you_are_bad__bad (3).npy,you_are_bad,you_are_bad,1,,you_are_bad
+1,2,you_are_good__good (2).npy,you_are_good,you_are_good,1,,you_are_good
+1,2,you_are_good__good (5).npy,you_are_good,you_are_good,1,,you_are_good
+1,2,you_are_welcome__you are welcome (2).npy,you_are_welcome,he_came_by_train,0,,you_are_welcome
+1,2,you_can_do_it__can do (4).npy,you_can_do_it,you_can_do_it,1,,you_can_do_it
+1,2,you_can_do_it__you can do it (2).npy,you_can_do_it,you_are_good,0,,you_are_good
+1,2,"you_do_anything,_i_do_not_care__donotcare.npy","you_do_anything,_i_do_not_care",i_do_not_agree,0,,i_do_not_agree
+1,2,"you_need_a_medicine,_take_this_one__medicine (4).npy","you_need_a_medicine,_take_this_one","you_need_a_medicine,_take_this_one",1,,"you_need_a_medicine,_take_this_one"
+1,3,He_is_going_into_the_room__room (3).npy,He_is_going_into_the_room,He_is_going_into_the_room,1,,He_is_going_into_the_room
+1,3,This_place_is_beautiful__beautiful (3).npy,This_place_is_beautiful,This_place_is_beautiful,1,,This_place_is_beautiful
+1,3,This_place_is_beautiful__beautiful (4).npy,This_place_is_beautiful,This_place_is_beautiful,1,,This_place_is_beautiful
+1,3,are_you_free_today__free (4).npy,are_you_free_today,are_you_free_today,1,,are_you_free_today
+1,3,are_you_hiding_something__MVI_6958.npy,are_you_hiding_something,shall_we_go_outside,0,,shall_we_go_outside
+1,3,are_you_hiding_something__are you hiding something.npy,are_you_hiding_something,could_you_please_talk_slower,0,,could_you_please_talk_slower
+1,3,bring_water_for_me__bring water for me (3).npy,bring_water_for_me,bring_water_for_me,1,,bring_water_for_me
+1,3,can_i_help_you__help (3).npy,can_i_help_you,how_can_i_help_you,0,,how_can_i_help_you
+1,3,can_i_help_you__help.npy,can_i_help_you,can_i_help_you,1,,can_i_help_you
+1,3,can_you_repeat_that_please__can you repeat that please (4).npy,can_you_repeat_that_please,when_will_the_train_leave,0,,when_will_the_train_leave
+1,3,comb_your_hair__comb (4).npy,comb_your_hair,comb_your_hair,1,,comb_your_hair
+1,3,congratulations__congratulations (4).npy,congratulations,congratulations,1,,congratulations
+1,3,congratulations__congratulations (7).npy,congratulations,congratulations,1,,congratulations
+1,3,could_you_please_talk_slower__could you please talk slower (5).npy,could_you_please_talk_slower,could_you_please_talk_slower,1,,could_you_please_talk_slower
+1,3,do_me_a_favour__do me a favour (2).npy,do_me_a_favour,can_i_help_you,0,,can_i_help_you
+1,3,do_me_a_favour__favour (2).npy,do_me_a_favour,do_me_a_favour,1,,do_me_a_favour
+1,3,do_not_abuse_him__abuse.npy,do_not_abuse_him,do_not_abuse_him,1,,do_not_abuse_him
+1,3,do_not_be_stubborn__stubborn.npy,do_not_be_stubborn,do_not_be_stubborn,1,,do_not_be_stubborn
+1,3,do_not_hurt_me__hurt me (2).npy,do_not_hurt_me,do_not_hurt_me,1,,do_not_hurt_me
+1,3,do_not_make_me_angry__do not make me angry.npy,do_not_make_me_angry,do_not_make_me_angry,1,,do_not_make_me_angry
+1,3,do_not_make_me_angry__me angry (3).npy,do_not_make_me_angry,why_are_you_angry,0,,why_are_you_angry
+1,3,do_not_take_it_to_the_heart__heart (5).npy,do_not_take_it_to_the_heart,i_am_afraid_of_that,0,,i_am_afraid_of_that
+1,3,do_not_worry__MVI_6633.npy,do_not_worry,do_not_make_me_angry,0,,do_not_make_me_angry
+1,3,do_not_worry__worry.npy,do_not_worry,i_enjoyed_a_lot,0,,i_enjoyed_a_lot
+1,3,do_you_need_something__do you need something.npy,do_you_need_something,you_are_welcome,0,,you_are_welcome
+1,3,go_and_sleep__sleep (3).npy,go_and_sleep,i_like_you_i_love_you,0,,i_like_you_i_love_you
+1,3,go_and_sleep__sleep.npy,go_and_sleep,go_and_sleep,1,,go_and_sleep
+1,3,had_your_food__food.npy,had_your_food,had_your_food,1,,had_your_food
+1,3,he_came_by_train__train (2).npy,he_came_by_train,which_collegeschool_are_you_from,0,,which_collegeschool_are_you_from
+1,3,he_is_on_the_way__way (2).npy,he_is_on_the_way,go_and_sleep,0,,had_your_food
+1,3,he_is_on_the_way__way (3).npy,he_is_on_the_way,he_is_on_the_way,1,,he_is_on_the_way
+1,3,he_she_is_my_friend__friend (3).npy,he_she_is_my_friend,go_and_sleep,0,,go_and_sleep
+1,3,he_would_be_coming_today__today (5).npy,he_would_be_coming_today,he_would_be_coming_today,1,,he_would_be_coming_today
+1,3,help_me__help me (1).npy,help_me,do_me_a_favour,0,,do_me_a_favour
+1,3,help_me__help me (8).npy,help_me,help_me,1,,help_me
+1,3,hi_how_are_you__hi how are you (1).npy,hi_how_are_you,hi_how_are_you,1,,hi_how_are_you
+1,3,how_are_things__how are things.npy,how_are_things,how_are_things,1,,how_are_things
+1,3,how_can_i_help_you__how can i help you (3).npy,how_can_i_help_you,i_can_not_help_you_there,0,,i_can_not_help_you_there
+1,3,how_can_i_help_you__how can i help you (5).npy,how_can_i_help_you,i_can_not_help_you_there,0,,i_can_not_help_you_there
+1,3,how_can_i_trust_you__trust (4).npy,how_can_i_trust_you,how_can_i_trust_you,1,,how_can_i_trust_you
+1,3,how_dare_you__dare (4).npy,how_dare_you,how_dare_you,1,,how_dare_you
+1,3,how_dare_you__how dare you (2).npy,how_dare_you,do_not_make_me_angry,0,,do_not_make_me_angry
+1,3,how_old_are_you__how old are you (6).npy,how_old_are_you,what_are_you_doing,0,,what_are_you_doing
+1,3,i_am_(age)__i am (age) (1).npy,i_am_(age),i_am_crying,0,,i_am_crying
+1,3,i_am_afraid_of_that__afraid (5).npy,i_am_afraid_of_that,i_am_not_really_sure,0,,i_am_not_really_sure
+1,3,i_am_afraid_of_that__i am afraid of that.npy,i_am_afraid_of_that,i_am_afraid_of_that,1,,i_am_afraid_of_that
+1,3,i_am_crying__i am crying.npy,i_am_crying,i_am_feeling_cold,0,,i_am_feeling_cold
+1,3,i_am_feeling_bored__bored (3).npy,i_am_feeling_bored,i_am_tired,0,,i_am_tired
+1,3,i_am_feeling_cold__cold (5).npy,i_am_feeling_cold,do_not_hurt_me,0,,do_not_hurt_me
+1,3,i_am_feeling_cold__i am feeling cold.npy,i_am_feeling_cold,you_can_do_it,0,,you_can_do_it
+1,3,i_am_fine._thank_you_sir__fine thank (2).npy,i_am_fine._thank_you_sir,i_am_fine._thank_you_sir,1,,i_am_fine._thank_you_sir
+1,3,i_am_hungry__i am hungry   (3).npy,i_am_hungry,i_am_really_grateful,0,,i_am_really_grateful
+1,3,i_am_hungry__i am hungry   (7).npy,i_am_hungry,i_am_hungry,1,,i_am_hungry
+1,3,i_am_in_dilemma_what_to_do__dilemma (2).npy,i_am_in_dilemma_what_to_do,i_am_in_dilemma_what_to_do,1,,i_am_in_dilemma_what_to_do
+1,3,i_am_not_really_sure__really sure (2).npy,i_am_not_really_sure,i_am_not_really_sure,1,,i_am_not_really_sure
+1,3,i_am_really_grateful__MVI_6539.npy,i_am_really_grateful,nice_to_meet_you,0,,i_am_really_grateful
+1,3,i_am_really_grateful__i am really grateful (2).npy,i_am_really_grateful,i_got_hurt,0,,i_got_hurt
+1,3,i_am_sitting_in_the_class__sitting (3).npy,i_am_sitting_in_the_class,i_am_sitting_in_the_class,1,,i_am_sitting_in_the_class
+1,3,i_am_so_sorry_to_hear_that__i am so sorry to hear that (2).npy,i_am_so_sorry_to_hear_that,you_can_do_it,0,,you_can_do_it
+1,3,i_am_suffering_from_fever__fever (4).npy,i_am_suffering_from_fever,i_am_suffering_from_fever,1,,i_am_suffering_from_fever
+1,3,i_am_suffering_from_fever__i am suffering from fever (2).npy,i_am_suffering_from_fever,i_am_feeling_cold,0,,i_am_feeling_cold
+1,3,i_am_tired__i am tired.npy,i_am_tired,i_am_tired,1,,i_am_tired
+1,3,i_am_very_happy__i am very happy.npy,i_am_very_happy,i_really_appreciate_it,0,,i_am_very_happy
+1,3,i_can_not_help_you_there__MVI_6854.npy,i_can_not_help_you_there,i_can_not_help_you_there,1,,i_can_not_help_you_there
+1,3,i_can_not_help_you_there__i can not help you there.npy,i_can_not_help_you_there,try_to_understand,0,,try_to_understand
+1,3,i_do_not_agree__i do not agree.npy,i_do_not_agree,how_can_i_trust_you,0,,i_am_not_really_sure
+1,3,i_do_not_like_it__hate it.npy,i_do_not_like_it,i_do_not_like_it,1,,i_do_not_like_it
+1,3,i_do_not_mean_it__mean (4).npy,i_do_not_mean_it,i_do_not_mean_it,1,,i_do_not_mean_it
+1,3,i_do_not_mean_it__mean (5).npy,i_do_not_mean_it,try_to_understand,0,,try_to_understand
+1,3,i_enjoyed_a_lot__enjoy.npy,i_enjoyed_a_lot,i_am_very_happy,0,,i_am_very_happy
+1,3,i_got_hurt__got hurt (2).npy,i_got_hurt,i_got_hurt,1,,i_got_hurt
+1,3,i_got_hurt__got hurt.npy,i_got_hurt,do_not_hurt_me,0,,do_not_hurt_me
+1,3,i_like_you_i_love_you__MVI_6956.npy,i_like_you_i_love_you,i_like_you_i_love_you,1,,i_like_you_i_love_you
+1,3,i_need_water__i need water 3.npy,i_need_water,i_am_feeling_cold,0,,i_need_water
+1,3,i_need_water__i need water 5.npy,i_need_water,i_need_water,1,,i_need_water
+1,3,i_promise__promise (4).npy,i_promise,i_promise,1,,i_promise
+1,3,i_really_appreciate_it__i really appreciate it (2).npy,i_really_appreciate_it,you_can_do_it,0,,you_can_do_it
+1,3,i_really_appreciate_it__i really appreciate it (7).npy,i_really_appreciate_it,i_really_appreciate_it,1,,i_really_appreciate_it
+1,3,i_somehow_got_to_know_about_it__somehow (4).npy,i_somehow_got_to_know_about_it,i_somehow_got_to_know_about_it,1,,i_somehow_got_to_know_about_it
+1,3,i_was_stopped_by_some_one__i was stopped by someone.npy,i_was_stopped_by_some_one,do_not_be_stubborn,0,,do_not_be_stubborn
+1,3,it_does_not_make_any_difference_to_me__difference (2).npy,it_does_not_make_any_difference_to_me,how_are_things,0,,how_are_things
+1,3,it_does_not_make_any_difference_to_me__difference.npy,it_does_not_make_any_difference_to_me,i_do_not_agree,0,,i_do_not_agree
+1,3,it_was_nice_chatting_with_you__it was nice chatting with you (2).npy,it_was_nice_chatting_with_you,do_not_be_stubborn,0,,he_she_is_my_friend
+1,3,let_him_take_time__time (2).npy,let_him_take_time,let_him_take_time,1,,let_him_take_time
+1,3,let_him_take_time__time.npy,let_him_take_time,let_him_take_time,1,,let_him_take_time
+1,3,my_name_is_xxxxxxxx__my name is xxxxxxxx (4).npy,my_name_is_xxxxxxxx,my_name_is_xxxxxxxx,1,,my_name_is_xxxxxxxx
+1,3,nice_to_meet_you__nice to meet you (4).npy,nice_to_meet_you,nice_to_meet_you,1,,nice_to_meet_you
+1,3,now_onwards_he_will_never_hurt_you__never hurt (2).npy,now_onwards_he_will_never_hurt_you,let_him_take_time,0,,now_onwards_he_will_never_hurt_you
+1,3,now_onwards_he_will_never_hurt_you__now onwards he will never hurt you.npy,now_onwards_he_will_never_hurt_you,he_would_be_coming_today,0,,he_would_be_coming_today
+1,3,pour_some_more_water_into_the_glass__pour.npy,pour_some_more_water_into_the_glass,He_is_going_into_the_room,0,,He_is_going_into_the_room
+1,3,prepare_the_bed__bed (3).npy,prepare_the_bed,prepare_the_bed,1,,prepare_the_bed
+1,3,serve_the_food__serve food.npy,serve_the_food,serve_the_food,1,,serve_the_food
+1,3,serve_the_food__serve.npy,serve_the_food,serve_the_food,1,,serve_the_food
+1,3,shall_we_go_outside__outside (4).npy,shall_we_go_outside,are_you_hiding_something,0,,are_you_hiding_something
+1,3,shall_we_go_outside__shall we go outside (2).npy,shall_we_go_outside,He_is_going_into_the_room,0,,He_is_going_into_the_room
+1,3,speak_softly__softly (5).npy,speak_softly,why_are_you_crying,0,,why_are_you_crying
+1,3,take_care_of_yourself__take care (3).npy,take_care_of_yourself,take_care_of_yourself,1,,take_care_of_yourself
+1,3,take_care_of_yourself__take care (4).npy,take_care_of_yourself,take_care_of_yourself,1,,take_care_of_yourself
+1,3,tell_me_truth__truth.npy,tell_me_truth,tell_me_truth,1,,tell_me_truth
+1,3,thank_you_so_much__thank you so much (4).npy,thank_you_so_much,thank_you_so_much,1,,thank_you_so_much
+1,3,that_is_so_kind_of_you__MVI_6106.npy,that_is_so_kind_of_you,take_care_of_yourself,0,,take_care_of_yourself
+1,3,that_is_so_kind_of_you__MVI_6396.npy,that_is_so_kind_of_you,take_care_of_yourself,0,,take_care_of_yourself
+1,3,try_to_understand__understand (3).npy,try_to_understand,try_to_understand,1,,try_to_understand
+1,3,turn_on_light_turn_off_light__turn on light turn off light.npy,turn_on_light_turn_off_light,turn_on_light_turn_off_light,1,,turn_on_light_turn_off_light
+1,3,we_are_all_with_you__MVI_6208.npy,we_are_all_with_you,are_you_hiding_something,0,,are_you_hiding_something
+1,3,we_are_all_with_you__we are all with you (2).npy,we_are_all_with_you,wear_the_shirt,0,,wear_the_shirt
+1,3,wear_the_shirt__shirt.npy,wear_the_shirt,it_was_nice_chatting_with_you,0,,it_was_nice_chatting_with_you
+1,3,what_are_you_doing__what are you doing (1).npy,what_are_you_doing,what_is_your_phone_number,0,,what_is_your_phone_number
+1,3,what_are_you_doing__what are you doing (8).npy,what_are_you_doing,what_are_you_doing,1,,what_you_want
+1,3,what_did_you_tell_him__what did you tell him (2).npy,what_did_you_tell_him,what_do_you_want_to_become,0,,what_do_you_want_to_become
+1,3,what_do_you_do__what do you do (4).npy,what_do_you_do,what_are_you_doing,0,,what_are_you_doing
+1,3,what_do_you_think__what do you think (3).npy,what_do_you_think,what_are_you_doing,0,,what_are_you_doing
+1,3,what_do_you_think__what do you think (8).npy,what_do_you_think,i_do_not_mean_it,0,,i_do_not_mean_it
+1,3,what_do_you_want_to_become__become (3).npy,what_do_you_want_to_become,why_are_you_angry,0,,why_are_you_angry
+1,3,what_happened__what happened.npy,what_happened,why_are_you_angry,0,,why_are_you_angry
+1,3,what_is_your_phone_number__what is your phone number (6).npy,what_is_your_phone_number,what_is_your_phone_number,1,,what_is_your_phone_number
+1,3,what_is_your_phone_number__what is your phone number (7).npy,what_is_your_phone_number,what_happened,0,,i_am_suffering_from_fever
+1,3,what_you_want__what you want (8).npy,what_you_want,what_are_you_doing,0,,what_are_you_doing
+1,3,when_will_the_train_leave__when will the train leave (2).npy,when_will_the_train_leave,i_was_stopped_by_some_one,0,,he_would_be_coming_today
+1,3,where_are_you_from__where are you from (1).npy,where_are_you_from,what_you_want,0,,what_you_want
+1,3,where_are_you_from__where are you from (6).npy,where_are_you_from,how_old_are_you,0,,how_old_are_you
+1,3,which_collegeschool_are_you_from__college school (3).npy,which_collegeschool_are_you_from,which_collegeschool_are_you_from,1,,which_collegeschool_are_you_from
+1,3,who_are_you__who are you (7).npy,who_are_you,do_you_need_something,0,,do_you_need_something
+1,3,why_are_you_angry__angry (4).npy,why_are_you_angry,what_do_you_want_to_become,0,,what_do_you_want_to_become
+1,3,why_are_you_angry__angry (5).npy,why_are_you_angry,what_do_you_want_to_become,0,,what_do_you_want_to_become
+1,3,why_are_you_crying__crying (2).npy,why_are_you_crying,why_are_you_crying,1,,turn_on_light_turn_off_light
+1,3,why_are_you_disappointed__disappointed.npy,why_are_you_disappointed,why_are_you_disappointed,1,,why_are_you_disappointed
+1,3,why_are_you_disappointed__why are you disappointed (2).npy,why_are_you_disappointed,i_am_in_dilemma_what_to_do,0,,i_am_in_dilemma_what_to_do
+1,3,you_are_bad__bad.npy,you_are_bad,you_are_bad,1,,you_are_bad
+1,3,you_are_good__you are good (2).npy,you_are_good,i_really_appreciate_it,0,,i_really_appreciate_it
+1,3,you_are_good__you are good.npy,you_are_good,you_can_do_it,0,,you_can_do_it
+1,3,you_are_welcome__welcome (2).npy,you_are_welcome,you_are_welcome,1,,you_are_welcome
+1,3,you_can_do_it__can do (5).npy,you_can_do_it,do_not_worry,0,,do_not_worry
+1,3,"you_do_anything,_i_do_not_care__care.npy","you_do_anything,_i_do_not_care",i_am_feeling_bored,0,,i_am_feeling_bored
+1,3,"you_do_anything,_i_do_not_care__dont care (2).npy","you_do_anything,_i_do_not_care",i_am_sitting_in_the_class,0,,i_am_sitting_in_the_class
+1,3,"you_need_a_medicine,_take_this_one__medicine.npy","you_need_a_medicine,_take_this_one",which_collegeschool_are_you_from,0,,which_collegeschool_are_you_from
+1,4,He_is_going_into_the_room__he is going into the room.npy,He_is_going_into_the_room,could_you_please_talk_slower,0,,could_you_please_talk_slower
+1,4,This_place_is_beautiful__MVI_6502.npy,This_place_is_beautiful,how_dare_you,0,,This_place_is_beautiful
+1,4,This_place_is_beautiful__this place is beautiful.npy,This_place_is_beautiful,This_place_is_beautiful,1,,This_place_is_beautiful
+1,4,are_you_free_today__free (5).npy,are_you_free_today,it_was_nice_chatting_with_you,0,,it_was_nice_chatting_with_you
+1,4,are_you_hiding_something__MVI_6817.npy,are_you_hiding_something,are_you_hiding_something,1,,are_you_hiding_something
+1,4,bring_water_for_me__bring water for me (7).npy,bring_water_for_me,bring_water_for_me,1,,bring_water_for_me
+1,4,bring_water_for_me__bring water for me (8).npy,bring_water_for_me,bring_water_for_me,1,,bring_water_for_me
+1,4,can_i_help_you__cannot help.npy,can_i_help_you,it_does_not_make_any_difference_to_me,0,,it_does_not_make_any_difference_to_me
+1,4,can_you_repeat_that_please__can you repeat that please (5).npy,can_you_repeat_that_please,when_will_the_train_leave,0,,when_will_the_train_leave
+1,4,can_you_repeat_that_please__can you repeat that please (7).npy,can_you_repeat_that_please,what_is_your_phone_number,0,,what_is_your_phone_number
+1,4,comb_your_hair__comb.npy,comb_your_hair,comb_your_hair,1,,comb_your_hair
+1,4,congratulations__congratulations (5).npy,congratulations,you_are_good,0,,you_are_good
+1,4,congratulations__congratulations (6).npy,congratulations,congratulations,1,,congratulations
+1,4,could_you_please_talk_slower__could you please talk slower (1).npy,could_you_please_talk_slower,i_am_not_really_sure,0,,why_are_you_angry
+1,4,do_me_a_favour__favour (3).npy,do_me_a_favour,do_me_a_favour,1,,do_me_a_favour
+1,4,do_not_abuse_him__abuse (2).npy,do_not_abuse_him,do_not_abuse_him,1,,do_not_abuse_him
+1,4,do_not_abuse_him__do not abuse him.npy,do_not_abuse_him,do_not_abuse_him,1,,do_not_abuse_him
+1,4,do_not_be_stubborn__stubborn (3).npy,do_not_be_stubborn,do_not_be_stubborn,1,,do_not_be_stubborn
+1,4,do_not_hurt_me__hurt me (4).npy,do_not_hurt_me,do_not_hurt_me,1,,i_am_not_really_sure
+1,4,do_not_make_me_angry__me angry (2).npy,do_not_make_me_angry,do_not_make_me_angry,1,,do_not_make_me_angry
+1,4,do_not_make_me_angry__me angry (4).npy,do_not_make_me_angry,do_not_make_me_angry,1,,do_not_make_me_angry
+1,4,do_not_take_it_to_the_heart__do not take it to the heart (2).npy,do_not_take_it_to_the_heart,i_am_afraid_of_that,0,,i_am_afraid_of_that
+1,4,do_not_worry__do not worry (2).npy,do_not_worry,it_was_nice_chatting_with_you,0,,it_was_nice_chatting_with_you
+1,4,do_you_need_something__need something.npy,do_you_need_something,do_you_need_something,1,,do_you_need_something
+1,4,do_you_need_something__something (2).npy,do_you_need_something,are_you_hiding_something,0,,are_you_hiding_something
+1,4,go_and_sleep__sleep (6).npy,go_and_sleep,i_like_you_i_love_you,0,,i_like_you_i_love_you
+1,4,had_your_food__food (5).npy,had_your_food,had_your_food,1,,had_your_food
+1,4,had_your_food__had your food (2).npy,had_your_food,i_am_afraid_of_that,0,,i_am_afraid_of_that
+1,4,he_came_by_train__train (3).npy,he_came_by_train,why_are_you_disappointed,0,,he_came_by_train
+1,4,he_is_on_the_way__he is on the way.npy,he_is_on_the_way,what_did_you_tell_him,0,,what_did_you_tell_him
+1,4,he_she_is_my_friend__friend (2).npy,he_she_is_my_friend,he_she_is_my_friend,1,,he_she_is_my_friend
+1,4,he_she_is_my_friend__she is my friend.npy,he_she_is_my_friend,This_place_is_beautiful,0,,This_place_is_beautiful
+1,4,he_would_be_coming_today__today.npy,he_would_be_coming_today,he_would_be_coming_today,1,,he_would_be_coming_today
+1,4,help_me__help me (4).npy,help_me,help_me,1,,i_promise
+1,4,help_me__help me (5).npy,help_me,help_me,1,,help_me
+1,4,hi_how_are_you__hi how are you (5).npy,hi_how_are_you,hi_how_are_you,1,,hi_how_are_you
+1,4,how_are_things__things (2).npy,how_are_things,how_are_things,1,,how_are_things
+1,4,how_can_i_help_you__how can i help you (1).npy,how_can_i_help_you,pour_some_more_water_into_the_glass,0,,pour_some_more_water_into_the_glass
+1,4,how_can_i_help_you__how can i help you (2).npy,how_can_i_help_you,can_i_help_you,0,,can_i_help_you
+1,4,how_can_i_trust_you__how can i trust you.npy,how_can_i_trust_you,what_are_you_doing,0,,what_are_you_doing
+1,4,how_dare_you__dare (2).npy,how_dare_you,how_dare_you,1,,how_dare_you
+1,4,how_old_are_you__how old are you (2).npy,how_old_are_you,how_old_are_you,1,,why_are_you_crying
+1,4,how_old_are_you__how old are you (3).npy,how_old_are_you,i_am_crying,0,,i_am_crying
+1,4,i_am_(age)__i am (age) (6).npy,i_am_(age),why_are_you_crying,0,,why_are_you_crying
+1,4,i_am_afraid_of_that__afraid.npy,i_am_afraid_of_that,i_am_afraid_of_that,1,,i_am_afraid_of_that
+1,4,i_am_crying__i am crying (2).npy,i_am_crying,i_got_hurt,0,,i_got_hurt
+1,4,i_am_crying__i am crying (6).npy,i_am_crying,i_am_crying,1,,i_am_crying
+1,4,i_am_feeling_bored__bored.npy,i_am_feeling_bored,i_am_tired,0,,i_am_tired
+1,4,i_am_feeling_cold__cold (2).npy,i_am_feeling_cold,i_am_feeling_cold,1,,i_am_feeling_cold
+1,4,i_am_feeling_cold__i am feeling cold (2).npy,i_am_feeling_cold,i_am_crying,0,,i_am_crying
+1,4,i_am_fine._thank_you_sir__fine thank.npy,i_am_fine._thank_you_sir,it_does_not_make_any_difference_to_me,0,,it_does_not_make_any_difference_to_me
+1,4,i_am_hungry__i am hungry   (1).npy,i_am_hungry,i_am_hungry,1,,i_am_hungry
+1,4,i_am_in_dilemma_what_to_do__dilemma (5).npy,i_am_in_dilemma_what_to_do,i_am_in_dilemma_what_to_do,1,,i_am_in_dilemma_what_to_do
+1,4,i_am_in_dilemma_what_to_do__dilemma.npy,i_am_in_dilemma_what_to_do,i_am_in_dilemma_what_to_do,1,,i_am_in_dilemma_what_to_do
+1,4,i_am_not_really_sure__MVI_6546.npy,i_am_not_really_sure,it_does_not_make_any_difference_to_me,0,,it_does_not_make_any_difference_to_me
+1,4,i_am_really_grateful__MVI_6104.npy,i_am_really_grateful,i_am_really_grateful,1,,i_am_really_grateful
+1,4,i_am_really_grateful__MVI_6395.npy,i_am_really_grateful,i_am_really_grateful,1,,i_am_really_grateful
+1,4,i_am_sitting_in_the_class__sitting (5).npy,i_am_sitting_in_the_class,i_am_sitting_in_the_class,1,,i_am_sitting_in_the_class
+1,4,i_am_so_sorry_to_hear_that__sorry hear (2).npy,i_am_so_sorry_to_hear_that,i_am_so_sorry_to_hear_that,1,,i_am_so_sorry_to_hear_that
+1,4,i_am_suffering_from_fever__i am suffering from fever.npy,i_am_suffering_from_fever,i_am_suffering_from_fever,1,,i_am_suffering_from_fever
+1,4,i_am_tired__tired (3).npy,i_am_tired,i_am_tired,1,,i_am_tired
+1,4,i_am_tired__tired (4).npy,i_am_tired,wear_the_shirt,0,,wear_the_shirt
+1,4,i_am_very_happy__very happy (3).npy,i_am_very_happy,i_enjoyed_a_lot,0,,i_am_very_happy
+1,4,i_can_not_help_you_there__MVI_6725.npy,i_can_not_help_you_there,how_can_i_help_you,0,,how_can_i_help_you
+1,4,i_do_not_agree__agree (4).npy,i_do_not_agree,i_do_not_agree,1,,i_do_not_agree
+1,4,i_do_not_agree__agree (5).npy,i_do_not_agree,do_not_abuse_him,0,,i_do_not_agree
+1,4,i_do_not_like_it__hate (2).npy,i_do_not_like_it,why_are_you_angry,0,,why_are_you_angry
+1,4,i_do_not_mean_it__i do not mean it (3).npy,i_do_not_mean_it,what_are_you_doing,0,,what_are_you_doing
+1,4,i_do_not_mean_it__mean (2).npy,i_do_not_mean_it,i_do_not_mean_it,1,,i_do_not_mean_it
+1,4,i_enjoyed_a_lot__enjoyed.npy,i_enjoyed_a_lot,it_does_not_make_any_difference_to_me,0,,it_does_not_make_any_difference_to_me
+1,4,i_got_hurt__got hurt (4).npy,i_got_hurt,i_am_so_sorry_to_hear_that,0,,i_am_so_sorry_to_hear_that
+1,4,i_got_hurt__got hurt (5).npy,i_got_hurt,i_got_hurt,1,,i_got_hurt
+1,4,i_like_you_i_love_you__i love you.npy,i_like_you_i_love_you,i_like_you_i_love_you,1,,i_like_you_i_love_you
+1,4,i_need_water__i need water 1.npy,i_need_water,i_need_water,1,,i_need_water
+1,4,i_need_water__i need water 4.npy,i_need_water,i_need_water,1,,i_need_water
+1,4,i_promise__i promise (2).npy,i_promise,when_will_the_train_leave,0,,when_will_the_train_leave
+1,4,i_really_appreciate_it__i really appreciate it (6).npy,i_really_appreciate_it,i_really_appreciate_it,1,,i_really_appreciate_it
+1,4,i_somehow_got_to_know_about_it__i somehow got to know about it..npy,i_somehow_got_to_know_about_it,what_do_you_think,0,,what_do_you_think
+1,4,i_somehow_got_to_know_about_it__somehow (2).npy,i_somehow_got_to_know_about_it,i_somehow_got_to_know_about_it,1,,i_somehow_got_to_know_about_it
+1,4,i_was_stopped_by_some_one__stopped.npy,i_was_stopped_by_some_one,i_was_stopped_by_some_one,1,,i_was_stopped_by_some_one
+1,4,it_does_not_make_any_difference_to_me__difference (5).npy,it_does_not_make_any_difference_to_me,it_does_not_make_any_difference_to_me,1,,it_does_not_make_any_difference_to_me
+1,4,it_does_not_make_any_difference_to_me__it does not make any difference to me.npy,it_does_not_make_any_difference_to_me,i_do_not_agree,0,,i_do_not_agree
+1,4,it_was_nice_chatting_with_you__it was nice chatting with you.npy,it_was_nice_chatting_with_you,i_am_tired,0,,i_am_tired
+1,4,let_him_take_time__time (4).npy,let_him_take_time,let_him_take_time,1,,let_him_take_time
+1,4,my_name_is_xxxxxxxx__my name is xxxxxxxx (2).npy,my_name_is_xxxxxxxx,my_name_is_xxxxxxxx,1,,my_name_is_xxxxxxxx
+1,4,my_name_is_xxxxxxxx__my name is xxxxxxxx (5).npy,my_name_is_xxxxxxxx,my_name_is_xxxxxxxx,1,,my_name_is_xxxxxxxx
+1,4,nice_to_meet_you__nice to meet you (1).npy,nice_to_meet_you,serve_the_food,0,,serve_the_food
+1,4,now_onwards_he_will_never_hurt_you__never hurt (5).npy,now_onwards_he_will_never_hurt_you,let_him_take_time,0,,let_him_take_time
+1,4,pour_some_more_water_into_the_glass__pour (2).npy,pour_some_more_water_into_the_glass,pour_some_more_water_into_the_glass,1,,pour_some_more_water_into_the_glass
+1,4,pour_some_more_water_into_the_glass__pour some more water into the glass.npy,pour_some_more_water_into_the_glass,pour_some_more_water_into_the_glass,1,,pour_some_more_water_into_the_glass
+1,4,prepare_the_bed__bed.npy,prepare_the_bed,prepare_the_bed,1,,prepare_the_bed
+1,4,serve_the_food__serve (3).npy,serve_the_food,serve_the_food,1,,serve_the_food
+1,4,serve_the_food__serve the food.npy,serve_the_food,serve_the_food,1,,serve_the_food
+1,4,shall_we_go_outside__shall we go outside.npy,shall_we_go_outside,he_would_be_coming_today,0,,he_would_be_coming_today
+1,4,speak_softly__softly (2).npy,speak_softly,do_not_worry,0,,do_not_worry
+1,4,speak_softly__speak softly (2).npy,speak_softly,could_you_please_talk_slower,0,,could_you_please_talk_slower
+1,4,take_care_of_yourself__Take care (2).npy,take_care_of_yourself,take_care_of_yourself,1,,take_care_of_yourself
+1,4,tell_me_truth__tell me truth.npy,tell_me_truth,how_are_things,0,,how_are_things
+1,4,tell_me_truth__truth (3).npy,tell_me_truth,tell_me_truth,1,,tell_me_truth
+1,4,thank_you_so_much__thank you so much (3).npy,thank_you_so_much,thank_you_so_much,1,,thank_you_so_much
+1,4,that_is_so_kind_of_you__MVI_6850.npy,that_is_so_kind_of_you,that_is_so_kind_of_you,1,,that_is_so_kind_of_you
+1,4,try_to_understand__try to understand (2).npy,try_to_understand,i_am_fine._thank_you_sir,0,,i_am_fine._thank_you_sir
+1,4,try_to_understand__understand (5).npy,try_to_understand,try_to_understand,1,,try_to_understand
+1,4,turn_on_light_turn_off_light__turn on (3).npy,turn_on_light_turn_off_light,turn_on_light_turn_off_light,1,,turn_on_light_turn_off_light
+1,4,we_are_all_with_you__MVI_6957.npy,we_are_all_with_you,i_am_sitting_in_the_class,0,,i_am_sitting_in_the_class
+1,4,we_are_all_with_you__all.npy,we_are_all_with_you,we_are_all_with_you,1,,we_are_all_with_you
+1,4,wear_the_shirt__shirt (4).npy,wear_the_shirt,i_was_stopped_by_some_one,0,,i_was_stopped_by_some_one
+1,4,what_are_you_doing__what are you doing (6).npy,what_are_you_doing,what_do_you_think,0,,what_do_you_think
+1,4,what_did_you_tell_him__MVI_6497.npy,what_did_you_tell_him,i_am_not_really_sure,0,,i_am_not_really_sure
+1,4,what_did_you_tell_him__tell him (2).npy,what_did_you_tell_him,what_did_you_tell_him,1,,what_did_you_tell_him
+1,4,what_do_you_do__what do you do (7).npy,what_do_you_do,what_you_want,0,,what_you_want
+1,4,what_do_you_think__what do you think (1).npy,what_do_you_think,what_are_you_doing,0,,what_are_you_doing
+1,4,what_do_you_want_to_become__what do you want to become (2).npy,what_do_you_want_to_become,what_you_want,0,,what_you_want
+1,4,what_do_you_want_to_become__what do you want to become.npy,what_do_you_want_to_become,"you_need_a_medicine,_take_this_one",0,,"you_need_a_medicine,_take_this_one"
+1,4,what_happened__happened.npy,what_happened,why_are_you_crying,0,,why_are_you_crying
+1,4,what_is_your_phone_number__what is your phone number (4).npy,what_is_your_phone_number,what_are_you_doing,0,,what_are_you_doing
+1,4,what_you_want__what you want (1).npy,what_you_want,what_are_you_doing,0,,what_are_you_doing
+1,4,what_you_want__what you want (5).npy,what_you_want,where_are_you_from,0,,which_collegeschool_are_you_from
+1,4,when_will_the_train_leave__leave (4).npy,when_will_the_train_leave,when_will_the_train_leave,1,,when_will_the_train_leave
+1,4,where_are_you_from__where are you from (4).npy,where_are_you_from,where_are_you_from,1,,where_are_you_from
+1,4,which_collegeschool_are_you_from__college school.npy,which_collegeschool_are_you_from,which_collegeschool_are_you_from,1,,which_collegeschool_are_you_from
+1,4,which_collegeschool_are_you_from__school college (2).npy,which_collegeschool_are_you_from,he_came_by_train,0,,he_came_by_train
+1,4,who_are_you__who are you (6).npy,who_are_you,who_are_you,1,,who_are_you
+1,4,why_are_you_angry__angry.npy,why_are_you_angry,why_are_you_angry,1,,why_are_you_angry
+1,4,why_are_you_angry__why are you angry (2).npy,why_are_you_angry,what_happened,0,,why_are_you_angry
+1,4,why_are_you_crying__crying.npy,why_are_you_crying,why_are_you_crying,1,,why_are_you_crying
+1,4,why_are_you_disappointed__why are you disappointed.npy,why_are_you_disappointed,who_are_you,0,,how_can_i_trust_you
+1,4,you_are_bad__bad 1.npy,you_are_bad,speak_softly,0,,speak_softly
+1,4,you_are_bad__you are bad.npy,you_are_bad,what_did_you_tell_him,0,,what_did_you_tell_him
+1,4,you_are_good__good (4).npy,you_are_good,you_are_good,1,,you_are_good
+1,4,you_are_welcome__welcome (3).npy,you_are_welcome,you_are_welcome,1,,you_are_welcome
+1,4,you_are_welcome__welcome (5).npy,you_are_welcome,you_are_welcome,1,,you_are_welcome
+1,4,you_can_do_it__can do (3).npy,you_can_do_it,you_can_do_it,1,,you_can_do_it
+1,4,"you_do_anything,_i_do_not_care__you do anything, i do not care (2).npy","you_do_anything,_i_do_not_care",why_are_you_disappointed,0,,i_am_in_dilemma_what_to_do
+1,4,"you_need_a_medicine,_take_this_one__medicine (2).npy","you_need_a_medicine,_take_this_one","you_need_a_medicine,_take_this_one",1,,"you_need_a_medicine,_take_this_one"
+1,4,"you_need_a_medicine,_take_this_one__you need a medicine, take this one..npy","you_need_a_medicine,_take_this_one",how_can_i_trust_you,0,,you_can_do_it
+1,5,He_is_going_into_the_room__room.npy,He_is_going_into_the_room,pour_some_more_water_into_the_glass,0,,pour_some_more_water_into_the_glass
+1,5,This_place_is_beautiful__this place is beautiful (2).npy,This_place_is_beautiful,thank_you_so_much,0,,thank_you_so_much
+1,5,are_you_free_today__free (2).npy,are_you_free_today,i_like_you_i_love_you,0,,i_like_you_i_love_you
+1,5,are_you_free_today__free (3).npy,are_you_free_today,are_you_free_today,1,,are_you_free_today
+1,5,are_you_hiding_something__MVI_6685.npy,are_you_hiding_something,are_you_hiding_something,1,,are_you_hiding_something
+1,5,bring_water_for_me__bring water for me (1).npy,bring_water_for_me,bring_water_for_me,1,,bring_water_for_me
+1,5,bring_water_for_me__bring water for me (5).npy,bring_water_for_me,i_am_hungry,0,,i_am_hungry
+1,5,can_i_help_you__can i help you.npy,can_i_help_you,can_i_help_you,1,,can_i_help_you
+1,5,can_you_repeat_that_please__can you repeat that please (3).npy,can_you_repeat_that_please,do_not_hurt_me,0,,do_not_hurt_me
+1,5,can_you_repeat_that_please__can you repeat that please (6).npy,can_you_repeat_that_please,can_you_repeat_that_please,1,,can_you_repeat_that_please
+1,5,comb_your_hair__comb your hair.npy,comb_your_hair,comb_your_hair,1,,comb_your_hair
+1,5,congratulations__congratulations (3).npy,congratulations,congratulations,1,,congratulations
+1,5,could_you_please_talk_slower__could you please talk slower (3).npy,could_you_please_talk_slower,how_dare_you,0,,how_dare_you
+1,5,could_you_please_talk_slower__could you please talk slower (4).npy,could_you_please_talk_slower,could_you_please_talk_slower,1,,could_you_please_talk_slower
+1,5,do_me_a_favour__favour (4).npy,do_me_a_favour,how_dare_you,0,,do_me_a_favour
+1,5,do_not_abuse_him__do not abuse him (2).npy,do_not_abuse_him,i_was_stopped_by_some_one,0,,i_was_stopped_by_some_one
+1,5,do_not_be_stubborn__do not be stubborn (2).npy,do_not_be_stubborn,do_not_abuse_him,0,,do_not_abuse_him
+1,5,do_not_be_stubborn__do not be stubborn.npy,do_not_be_stubborn,do_not_take_it_to_the_heart,0,,do_not_take_it_to_the_heart
+1,5,do_not_hurt_me__hurt me (3).npy,do_not_hurt_me,do_not_hurt_me,1,,do_not_hurt_me
+1,5,do_not_make_me_angry__me angry.npy,do_not_make_me_angry,do_not_make_me_angry,1,,do_not_make_me_angry
+1,5,do_not_take_it_to_the_heart__heart (4).npy,do_not_take_it_to_the_heart,do_not_be_stubborn,0,,do_not_be_stubborn
+1,5,do_not_take_it_to_the_heart__heart.npy,do_not_take_it_to_the_heart,do_not_be_stubborn,0,,do_not_be_stubborn
+1,5,do_not_worry__worry (4).npy,do_not_worry,do_not_hurt_me,0,,do_not_hurt_me
+1,5,do_you_need_something__do you need something (2).npy,do_you_need_something,can_you_repeat_that_please,0,,can_i_help_you
+1,5,do_you_need_something__need something (2).npy,do_you_need_something,shall_we_go_outside,0,,do_you_need_something
+1,5,go_and_sleep__sleep (5).npy,go_and_sleep,go_and_sleep,1,,go_and_sleep
+1,5,had_your_food__food (2).npy,had_your_food,had_your_food,1,,had_your_food
+1,5,had_your_food__food (4).npy,had_your_food,had_your_food,1,,had_your_food
+1,5,he_came_by_train__train (5).npy,he_came_by_train,thank_you_so_much,0,,thank_you_so_much
+1,5,he_is_on_the_way__he is on the way (2).npy,he_is_on_the_way,do_me_a_favour,0,,do_me_a_favour
+1,5,he_she_is_my_friend__MVI_6500.npy,he_she_is_my_friend,go_and_sleep,0,,go_and_sleep
+1,5,he_she_is_my_friend__friend (4).npy,he_she_is_my_friend,go_and_sleep,0,,go_and_sleep
+1,5,he_would_be_coming_today__he would be coming today (2).npy,he_would_be_coming_today,when_will_the_train_leave,0,,when_will_the_train_leave
+1,5,help_me__help me (6).npy,help_me,do_me_a_favour,0,,do_me_a_favour
+1,5,hi_how_are_you__hi how are you (2).npy,hi_how_are_you,hi_how_are_you,1,,hi_how_are_you
+1,5,hi_how_are_you__hi how are you (3).npy,hi_how_are_you,i_am_in_dilemma_what_to_do,0,,i_am_in_dilemma_what_to_do
+1,5,how_are_things__things.npy,how_are_things,how_are_things,1,,how_are_things
+1,5,how_can_i_help_you__how can i help you (6).npy,how_can_i_help_you,how_can_i_help_you,1,,how_can_i_help_you
+1,5,how_can_i_trust_you__trust (3).npy,how_can_i_trust_you,i_am_not_really_sure,0,,i_am_not_really_sure
+1,5,how_can_i_trust_you__trust.npy,how_can_i_trust_you,what_is_your_phone_number,0,,what_is_your_phone_number
+1,5,how_dare_you__how dare you.npy,how_dare_you,congratulations,0,,congratulations
+1,5,how_old_are_you__how old are you (5).npy,how_old_are_you,how_old_are_you,1,,how_old_are_you
+1,5,how_old_are_you__how old are you (7).npy,how_old_are_you,i_am_so_sorry_to_hear_that,0,,i_am_so_sorry_to_hear_that
+1,5,i_am_(age)__i am (age) (4).npy,i_am_(age),i_am_(age),1,,i_am_(age)
+1,5,i_am_afraid_of_that__i am afraid of that (2).npy,i_am_afraid_of_that,how_are_things,0,,i_am_afraid_of_that
+1,5,i_am_crying__i am crying (3).npy,i_am_crying,i_am_crying,1,,i_am_crying
+1,5,i_am_crying__i am crying (4).npy,i_am_crying,i_am_crying,1,,i_am_crying
+1,5,i_am_feeling_bored__i am feeling bored (2).npy,i_am_feeling_bored,i_am_tired,0,,i_am_tired
+1,5,i_am_feeling_cold__cold (4).npy,i_am_feeling_cold,i_am_crying,0,,i_am_hungry
+1,5,i_am_fine._thank_you_sir__fine thank (4).npy,i_am_fine._thank_you_sir,i_am_fine._thank_you_sir,1,,i_am_fine._thank_you_sir
+1,5,i_am_fine._thank_you_sir__fine thank (5).npy,i_am_fine._thank_you_sir,i_am_fine._thank_you_sir,1,,i_am_fine._thank_you_sir
+1,5,i_am_hungry__i am hungry   (4).npy,i_am_hungry,i_am_hungry,1,,i_am_hungry
+1,5,i_am_in_dilemma_what_to_do__dilemma (3).npy,i_am_in_dilemma_what_to_do,i_am_in_dilemma_what_to_do,1,,comb_your_hair
+1,5,i_am_in_dilemma_what_to_do__dilemma (4).npy,i_am_in_dilemma_what_to_do,i_am_in_dilemma_what_to_do,1,,go_and_sleep
+1,5,i_am_not_really_sure__i am not really sure (2).npy,i_am_not_really_sure,how_can_i_help_you,0,,can_i_help_you
+1,5,i_am_really_grateful__MVI_6849.npy,i_am_really_grateful,nice_to_meet_you,0,,nice_to_meet_you
+1,5,i_am_sitting_in_the_class__sitting.npy,i_am_sitting_in_the_class,i_am_sitting_in_the_class,1,,i_am_sitting_in_the_class
+1,5,i_am_so_sorry_to_hear_that__i am so sorry to hear that.npy,i_am_so_sorry_to_hear_that,i_am_so_sorry_to_hear_that,1,,i_am_so_sorry_to_hear_that
+1,5,i_am_so_sorry_to_hear_that__sorry hear (5).npy,i_am_so_sorry_to_hear_that,that_is_so_kind_of_you,0,,that_is_so_kind_of_you
+1,5,i_am_suffering_from_fever__fever (5).npy,i_am_suffering_from_fever,i_am_suffering_from_fever,1,,i_am_suffering_from_fever
+1,5,i_am_tired__tired (5).npy,i_am_tired,i_am_feeling_bored,0,,i_am_feeling_bored
+1,5,i_am_tired__tired.npy,i_am_tired,i_am_tired,1,,i_am_tired
+1,5,i_am_very_happy__very happy.npy,i_am_very_happy,i_am_very_happy,1,,i_am_very_happy
+1,5,i_can_not_help_you_there__MVI_6545.npy,i_can_not_help_you_there,how_can_i_help_you,0,,how_can_i_help_you
+1,5,i_do_not_agree__agree (3).npy,i_do_not_agree,are_you_free_today,0,,are_you_free_today
+1,5,i_do_not_agree__agree.npy,i_do_not_agree,are_you_free_today,0,,are_you_free_today
+1,5,i_do_not_like_it__i do not like it.npy,i_do_not_like_it,he_would_be_coming_today,0,,he_would_be_coming_today
+1,5,i_do_not_mean_it__mean (3).npy,i_do_not_mean_it,i_do_not_mean_it,1,,i_do_not_mean_it
+1,5,i_enjoyed_a_lot__i enjoyed a lot (2).npy,i_enjoyed_a_lot,it_does_not_make_any_difference_to_me,0,,it_does_not_make_any_difference_to_me
+1,5,i_enjoyed_a_lot__i enjoyed a lot.npy,i_enjoyed_a_lot,i_am_feeling_bored,0,,i_am_feeling_bored
+1,5,i_got_hurt__got hurt (3).npy,i_got_hurt,i_got_hurt,1,,i_got_hurt
+1,5,i_like_you_i_love_you__MVI_6505.npy,i_like_you_i_love_you,i_like_you_i_love_you,1,,i_like_you_i_love_you
+1,5,i_like_you_i_love_you__MVI_6814.npy,i_like_you_i_love_you,i_like_you_i_love_you,1,,i_like_you_i_love_you
+1,5,i_need_water__i need water 6.npy,i_need_water,i_need_water,1,,i_need_water
+1,5,i_promise__promise (2).npy,i_promise,i_am_very_happy,0,,i_am_very_happy
+1,5,i_promise__promise.npy,i_promise,i_promise,1,,i_promise
+1,5,i_really_appreciate_it__i really appreciate it (5).npy,i_really_appreciate_it,i_really_appreciate_it,1,,i_really_appreciate_it
+1,5,i_somehow_got_to_know_about_it__somehow (3).npy,i_somehow_got_to_know_about_it,i_somehow_got_to_know_about_it,1,,i_somehow_got_to_know_about_it
+1,5,i_somehow_got_to_know_about_it__somehow.npy,i_somehow_got_to_know_about_it,i_somehow_got_to_know_about_it,1,,i_somehow_got_to_know_about_it
+1,5,i_was_stopped_by_some_one__stopped (2).npy,i_was_stopped_by_some_one,i_was_stopped_by_some_one,1,,i_was_stopped_by_some_one
+1,5,it_does_not_make_any_difference_to_me__difference (4).npy,it_does_not_make_any_difference_to_me,it_does_not_make_any_difference_to_me,1,,it_does_not_make_any_difference_to_me
+1,5,it_was_nice_chatting_with_you__MVI_6107.npy,it_was_nice_chatting_with_you,it_was_nice_chatting_with_you,1,,it_was_nice_chatting_with_you
+1,5,it_was_nice_chatting_with_you__MVI_6542.npy,it_was_nice_chatting_with_you,it_was_nice_chatting_with_you,1,,it_was_nice_chatting_with_you
+1,5,let_him_take_time__let him take time.npy,let_him_take_time,let_him_take_time,1,,let_him_take_time
+1,5,my_name_is_xxxxxxxx__my name is xxxxxxxx (6).npy,my_name_is_xxxxxxxx,can_you_repeat_that_please,0,,can_you_repeat_that_please
+1,5,my_name_is_xxxxxxxx__my name is xxxxxxxx (7).npy,my_name_is_xxxxxxxx,who_are_you,0,,who_are_you
+1,5,nice_to_meet_you__nice to meet you (7).npy,nice_to_meet_you,i_am_crying,0,,i_am_crying
+1,5,now_onwards_he_will_never_hurt_you__never hurt (4).npy,now_onwards_he_will_never_hurt_you,now_onwards_he_will_never_hurt_you,1,,now_onwards_he_will_never_hurt_you
+1,5,pour_some_more_water_into_the_glass__pour (5).npy,pour_some_more_water_into_the_glass,pour_some_more_water_into_the_glass,1,,pour_some_more_water_into_the_glass
+1,5,pour_some_more_water_into_the_glass__pour some more water into the glass (2).npy,pour_some_more_water_into_the_glass,He_is_going_into_the_room,0,,He_is_going_into_the_room
+1,5,prepare_the_bed__bed (4).npy,prepare_the_bed,prepare_the_bed,1,,prepare_the_bed
+1,5,serve_the_food__serve (4).npy,serve_the_food,serve_the_food,1,,serve_the_food
+1,5,serve_the_food__serve (5).npy,serve_the_food,when_will_the_train_leave,0,,when_will_the_train_leave
+1,5,shall_we_go_outside__MVI_6498.npy,shall_we_go_outside,shall_we_go_outside,1,,shall_we_go_outside
+1,5,speak_softly__softly.npy,speak_softly,speak_softly,1,,speak_softly
+1,5,speak_softly__speak softly.npy,speak_softly,what_do_you_think,0,,what_do_you_do
+1,5,take_care_of_yourself__take care of yourself (2).npy,take_care_of_yourself,i_like_you_i_love_you,0,,i_like_you_i_love_you
+1,5,tell_me_truth__truth (2).npy,tell_me_truth,tell_me_truth,1,,tell_me_truth
+1,5,thank_you_so_much__thank you so much (5).npy,thank_you_so_much,thank_you_so_much,1,,thank_you_so_much
+1,5,thank_you_so_much__thank you so much (8).npy,thank_you_so_much,thank_you_so_much,1,,thank_you_so_much
+1,5,that_is_so_kind_of_you__that is so kind of you (2).npy,that_is_so_kind_of_you,that_is_so_kind_of_you,1,,that_is_so_kind_of_you
+1,5,try_to_understand__understand (2).npy,try_to_understand,i_do_not_like_it,0,,try_to_understand
+1,5,try_to_understand__understand.npy,try_to_understand,try_to_understand,1,,try_to_understand
+1,5,turn_on_light_turn_off_light__turn on (4).npy,turn_on_light_turn_off_light,turn_on_light_turn_off_light,1,,turn_on_light_turn_off_light
+1,5,we_are_all_with_you__MVI_6684.npy,we_are_all_with_you,we_are_all_with_you,1,,we_are_all_with_you
+1,5,wear_the_shirt__wear the shirt (2).npy,wear_the_shirt,prepare_the_bed,0,,prepare_the_bed
+1,5,wear_the_shirt__wear the shirt.npy,wear_the_shirt,how_can_i_help_you,0,,turn_on_light_turn_off_light
+1,5,what_are_you_doing__what are you doing (5).npy,what_are_you_doing,what_do_you_do,0,,what_do_you_do
+1,5,what_did_you_tell_him__tell him (3).npy,what_did_you_tell_him,what_did_you_tell_him,1,,what_did_you_tell_him
+1,5,what_did_you_tell_him__what did you tell him.npy,what_did_you_tell_him,you_are_bad,0,,you_are_bad
+1,5,what_do_you_do__what do you do (5).npy,what_do_you_do,what_do_you_think,0,,what_do_you_think
+1,5,what_do_you_think__what do you think (5).npy,what_do_you_think,what_do_you_think,1,,what_are_you_doing
+1,5,what_do_you_want_to_become__become (5).npy,what_do_you_want_to_become,turn_on_light_turn_off_light,0,,turn_on_light_turn_off_light
+1,5,what_do_you_want_to_become__become.npy,what_do_you_want_to_become,why_are_you_angry,0,,why_are_you_angry
+1,5,what_happened__happened (3).npy,what_happened,why_are_you_disappointed,0,,why_are_you_disappointed
+1,5,what_is_your_phone_number__what is your phone number (3).npy,what_is_your_phone_number,what_is_your_phone_number,1,,what_is_your_phone_number
+1,5,what_you_want__what you want (3).npy,what_you_want,where_are_you_from,0,,where_are_you_from
+1,5,what_you_want__what you want (6).npy,what_you_want,where_are_you_from,0,,where_are_you_from
+1,5,when_will_the_train_leave__leave.npy,when_will_the_train_leave,when_will_the_train_leave,1,,when_will_the_train_leave
+1,5,where_are_you_from__where are you from (5).npy,where_are_you_from,where_are_you_from,1,,where_are_you_from
+1,5,which_collegeschool_are_you_from__college school (2).npy,which_collegeschool_are_you_from,what_you_want,0,,what_you_want
+1,5,which_collegeschool_are_you_from__school college.npy,which_collegeschool_are_you_from,which_collegeschool_are_you_from,1,,which_collegeschool_are_you_from
+1,5,who_are_you__who are you (5).npy,who_are_you,what_happened,0,,what_happened
+1,5,why_are_you_angry__why are you angry.npy,why_are_you_angry,he_is_on_the_way,0,,he_is_on_the_way
+1,5,why_are_you_crying__crying (3).npy,why_are_you_crying,i_need_water,0,,i_need_water
+1,5,why_are_you_crying__crying (5).npy,why_are_you_crying,why_are_you_angry,0,,why_are_you_angry
+1,5,why_are_you_disappointed__disappointed (2).npy,why_are_you_disappointed,what_happened,0,,what_happened
+1,5,you_are_bad__bad (5).npy,you_are_bad,why_are_you_disappointed,0,,why_are_you_angry
+1,5,you_are_bad__you are bad (2).npy,you_are_bad,how_dare_you,0,,how_dare_you
+1,5,you_are_good__good (3).npy,you_are_good,you_are_good,1,,you_are_good
+1,5,you_are_welcome__welcome.npy,you_are_welcome,you_are_welcome,1,,you_are_welcome
+1,5,you_are_welcome__you are welcome.npy,you_are_welcome,help_me,0,,can_i_help_you
+1,5,you_can_do_it__can do.npy,you_can_do_it,you_can_do_it,1,,you_can_do_it
+1,5,"you_do_anything,_i_do_not_care__dont care.npy","you_do_anything,_i_do_not_care","you_do_anything,_i_do_not_care",1,,"you_do_anything,_i_do_not_care"
+1,5,"you_need_a_medicine,_take_this_one__medicine (3).npy","you_need_a_medicine,_take_this_one","you_need_a_medicine,_take_this_one",1,,"you_need_a_medicine,_take_this_one"
+1,5,"you_need_a_medicine,_take_this_one__medicine (5).npy","you_need_a_medicine,_take_this_one","you_need_a_medicine,_take_this_one",1,,"you_need_a_medicine,_take_this_one"
