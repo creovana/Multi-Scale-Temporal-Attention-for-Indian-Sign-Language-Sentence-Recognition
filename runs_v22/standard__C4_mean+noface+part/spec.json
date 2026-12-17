@@ -1,0 +1,30 @@
+{
+ "protocol": "standard",
+ "config": "C4 mean+noface+part",
+ "cfg": {
+  "model": "amtf",
+  "gated": false,
+  "face": false,
+  "local": true,
+  "vel": true,
+  "part": true,
+  "aug": "struct",
+  "mirror": false,
+  "affine": true,
+  "hand_drop": true,
+  "crop": true,
+  "noise": 0.01,
+  "rot_deg": 15,
+  "epochs": 60,
+  "lr": 0.001,
+  "wd": 0.01,
+  "batch": 32,
+  "masked": true,
+  "word_aux": 0.0
+ },
+ "seeds": 1,
+ "tta": false,
+ "leaky": false,
+ "n_videos": 680,
+ "n_classes": 98
+}

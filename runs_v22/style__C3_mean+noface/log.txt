@@ -1,0 +1,3 @@
+[style__C3_mean+noface] held-out rec=fixed-length: acc=11.76 (22/187, 0 unseen-sentence videos excluded) train=493 [222s]
+[style__C3_mean+noface] held-out rec=natural-length: acc=6.01 (28/466, 27 unseen-sentence videos excluded) train=187 [309s]
+DONE style__C3_mean+noface [309s]
