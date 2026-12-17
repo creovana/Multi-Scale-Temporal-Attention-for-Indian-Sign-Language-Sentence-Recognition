@@ -1,0 +1,2 @@
+comparison,n_paired_folds,mean_dAcc,sd_dAcc,wilcoxon_W,wilcoxon_p,effect_r,corrected_t,corrected_t_p,mcnemar_ref_only,mcnemar_other_only,mcnemar_p
+Transformer+aug vs Transformer (base strategy),10,3.750000000000001,3.3686494212801312,3.5,0.01171875,0.7970527853825942,1.8816611994177486,0.09256056903242976,177,126,0.003999404981388169

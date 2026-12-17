@@ -1,0 +1,2 @@
+comparison,n_paired_folds,mean_dAcc,sd_dAcc,wilcoxon_W,wilcoxon_p,effect_r,corrected_t,corrected_t_p,mcnemar_ref_only,mcnemar_other_only,mcnemar_p
+BiGRU+aug vs BiGRU (base strategy),10,9.558823529411764,4.425360315016615,0.0,0.00390625,0.9618783041422524,3.6510836637043766,0.005308575766552716,222,92,1.5012184036694734e-13

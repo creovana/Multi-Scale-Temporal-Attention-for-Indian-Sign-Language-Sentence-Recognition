@@ -1,0 +1,13 @@
+level,protocol,description,acc,sd,n,unit,correct,tested
+strict,Cross-style: test on natural-length,train on the other recording style (C3 mean+noface),6.008583690987124,,1,video,28.0,466.0
+strict,Cross-style: test on fixed-length,train on the other recording style (C3 mean+noface),11.76470588235294,,1,video,22.0,187.0
+strict,Leave-one-naming-group-out,"session proxy, 4 groups, pooled (C3 mean+noface)",30.842911877394634,,1,video,161.0,522.0
+strict,Nested CV (5 outer folds),configuration chosen on inner folds only; + TTA,52.79411764705882,7.994104661721694,5,video,359.0,680.0
+standard,Repeated stratified 5-fold × 2,"C3, single model, no TTA",50.22058823529412,4.439590895596288,10,video,683.0,1360.0
+liberal,L1 global normalisation,standardisation statistics include test videos,50.88235294117648,4.139908311840955,5,video,346.0,680.0
+liberal,L2 oracle epoch,best test accuracy over epochs (every 5),51.32352941176471,5.131278330108206,5,video,344.0,680.0
+liberal,L2b best configuration per test fold,max over 4 candidates chosen on test,54.044117647058826,4.1486056077967515,10,video,,
+liberal,L5 frame-level split,single frames split at random,66.58318014705883,0.35416976416969925,5,frame,28977.0,43520.0
+liberal,L4 clip-level split,5 overlapping clips per video split at random,94.82352941176471,0.787829131528174,5,clip,3224.0,3400.0
+liberal,L3 augment-then-split,5 augmented copies made before the split,99.75490196078434,0.24509803921567652,5,copy,4070.0,4080.0
+liberal,L6 resubstitution,trained and tested on the same videos,100.0,,1,video,680.0,680.0

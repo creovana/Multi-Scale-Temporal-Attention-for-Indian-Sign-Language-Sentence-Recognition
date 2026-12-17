@@ -1,0 +1,2 @@
+comparison,n_paired_folds,mean_dAcc,sd_dAcc,wilcoxon_W,wilcoxon_p,effect_r,corrected_t,corrected_t_p,mcnemar_ref_only,mcnemar_other_only,mcnemar_p
+C1 gated+face vs AMTF-Net v21,10,1.9852941176470587,3.6196590929603154,13.0,0.158203125,0.44624187777048907,0.9270927053214089,0.3780697927474751,156,129,0.12338374257749953

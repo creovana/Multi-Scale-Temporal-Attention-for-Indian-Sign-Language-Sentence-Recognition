@@ -1,0 +1,2 @@
+comparison,n_paired_folds,mean_dAcc,sd_dAcc,wilcoxon_W,wilcoxon_p,effect_r,corrected_t,corrected_t_p,mcnemar_ref_only,mcnemar_other_only,mcnemar_p
+BiLSTM+aug vs BiLSTM (base strategy),10,9.63235294117647,4.137005149974904,0.0,0.001953125,0.9794424813518325,3.9356122490354735,0.003428711262222244,231,100,4.45584236577217e-13

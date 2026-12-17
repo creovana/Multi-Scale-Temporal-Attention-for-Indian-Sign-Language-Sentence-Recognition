@@ -1,0 +1,5 @@
+heldout,acc,n_correct,n_test,n_heldout_total,n_train
+camera-id,18.181818181818183,8,44,44,636
+full-sentence,5.755395683453238,8,139,297,383
+keyword-indexed,35.85657370517929,90,251,251,429
+other,62.5,55,88,88,592

@@ -1,0 +1,2 @@
+comparison,n_paired_folds,mean_dAcc,sd_dAcc,wilcoxon_W,wilcoxon_p,effect_r,corrected_t,corrected_t_p,mcnemar_ref_only,mcnemar_other_only,mcnemar_p
+TCN+aug vs TCN (base strategy),10,12.941176470588236,3.815980481574228,0.0,0.001953125,0.9794424813518325,5.732361791744905,0.0002825100827503682,257,81,1.796925168251055e-22
